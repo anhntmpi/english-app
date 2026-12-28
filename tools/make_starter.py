@@ -135,6 +135,24 @@ W = [
     [("It's worth noting that the study only included adults.", "Điều đáng chú ý là nghiên cứu chỉ gồm người trưởng thành.")])]),
 ]
 
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from starter_extra import X
+from starter_extra2 import Y
+
+# Chuyển các mục một-nghĩa sang cùng định dạng với W
+for word, typ, ipa, level, topic, tags, pos, vi, en, ex_en, ex_vi in X + Y:
+    W.append((word, typ, ipa, level, topic, tags, [(pos, vi, en, [(ex_en, ex_vi)])]))
+
+# Bỏ từ trùng (không phân biệt hoa thường), giữ mục đầu tiên
+seen, uniq = set(), []
+for item in W:
+    key = item[0].lower()
+    if key not in seen:
+        seen.add(key)
+        uniq.append(item)
+W = uniq
+
 words = []
 for word, typ, ipa, level, topic, tags, senses in W:
     words.append({

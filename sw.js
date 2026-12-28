@@ -1,6 +1,6 @@
-// Service worker: cache toàn bộ file của app để chạy offline.
+﻿// Service worker: cache toàn bộ file của app để chạy offline.
 // Khi sửa bất kỳ file nào, tăng VERSION để iPhone tải bản mới.
-const VERSION = 'v1.0.0';
+const VERSION = 'v1.0.1';
 const CACHE = `english-app-${VERSION}`;
 const FILES = [
   './', './index.html', './manifest.webmanifest', './css/app.css',

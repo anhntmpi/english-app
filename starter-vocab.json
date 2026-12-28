@@ -1026,6 +1026,3256 @@
       ],
       "image": "",
       "audio": ""
+    },
+    {
+      "word": "assert",
+      "type": "word",
+      "ipa": "/əˈsɜːt/",
+      "level": "C1",
+      "topic": "History and Education",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "khẳng định",
+          "definitionEn": "to state something firmly as a fact",
+          "examples": [
+            {
+              "en": "The author asserts that creativity can be taught.",
+              "vi": "Tác giả khẳng định rằng sự sáng tạo có thể được dạy."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "attribute",
+      "type": "word",
+      "ipa": "/əˈtrɪbjuːt/",
+      "level": "C1",
+      "topic": "History and Education",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "cho là do, quy cho",
+          "definitionEn": "to say that something is caused by something else",
+          "examples": [
+            {
+              "en": "Researchers attribute the decline to poor diet.",
+              "vi": "Các nhà nghiên cứu cho rằng sự suy giảm này là do chế độ ăn kém."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "coherent",
+      "type": "word",
+      "ipa": "/kəʊˈhɪərənt/",
+      "level": "C1",
+      "topic": "History and Education",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "mạch lạc, chặt chẽ",
+          "definitionEn": "logical and well organised so that it is easy to understand",
+          "examples": [
+            {
+              "en": "She gave a clear and coherent account of the events.",
+              "vi": "Cô ấy trình bày diễn biến sự việc rõ ràng và mạch lạc."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "concede",
+      "type": "word",
+      "ipa": "/kənˈsiːd/",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "thừa nhận (miễn cưỡng)",
+          "definitionEn": "to admit that something is true, often unwillingly",
+          "examples": [
+            {
+              "en": "The minister conceded that mistakes had been made.",
+              "vi": "Bộ trưởng thừa nhận rằng đã có sai sót."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "consensus",
+      "type": "word",
+      "ipa": "/kənˈsensəs/",
+      "level": "C1",
+      "topic": "Society and Culture",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "noun",
+          "meaningVi": "sự đồng thuận",
+          "definitionEn": "an opinion that all members of a group agree with",
+          "examples": [
+            {
+              "en": "There is no consensus among experts on the best treatment.",
+              "vi": "Giữa các chuyên gia chưa có sự đồng thuận về phương pháp điều trị tốt nhất."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "controversial",
+      "type": "word",
+      "ipa": "/ˌkɒntrəˈvɜːʃl/",
+      "level": "B2",
+      "topic": "News and Current Affairs",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "gây tranh cãi",
+          "definitionEn": "causing a lot of disagreement among people",
+          "examples": [
+            {
+              "en": "The plan to ban cars in the centre is highly controversial.",
+              "vi": "Kế hoạch cấm ô tô vào trung tâm gây tranh cãi rất lớn."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "crucial",
+      "type": "word",
+      "ipa": "/ˈkruːʃl/",
+      "level": "B2",
+      "topic": "Business and Economics",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "then chốt, quan trọng",
+          "definitionEn": "extremely important because other things depend on it",
+          "examples": [
+            {
+              "en": "Trust is crucial to any long-term partnership.",
+              "vi": "Sự tin tưởng là yếu tố then chốt của mọi quan hệ đối tác lâu dài."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "deliberate",
+      "type": "word",
+      "ipa": "/dɪˈlɪbərət/",
+      "level": "C1",
+      "topic": "Psychology",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "cố ý, có chủ ý",
+          "definitionEn": "done intentionally and not by accident",
+          "examples": [
+            {
+              "en": "It was a deliberate attempt to mislead voters.",
+              "vi": "Đó là một nỗ lực cố ý đánh lừa cử tri."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "detrimental",
+      "type": "word",
+      "ipa": "/ˌdetrɪˈmentl/",
+      "level": "C1",
+      "topic": "Science and Technology",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "có hại",
+          "definitionEn": "causing harm or damage",
+          "examples": [
+            {
+              "en": "Lack of sleep is detrimental to your health.",
+              "vi": "Thiếu ngủ có hại cho sức khoẻ của bạn."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "discrepancy",
+      "type": "word",
+      "ipa": "/dɪˈskrepənsi/",
+      "level": "C1",
+      "topic": "Business and Economics",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "noun",
+          "meaningVi": "sự chênh lệch, không khớp",
+          "definitionEn": "a difference between two things that should be the same",
+          "examples": [
+            {
+              "en": "There is a discrepancy between the two sets of figures.",
+              "vi": "Có sự chênh lệch giữa hai bộ số liệu."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "disparity",
+      "type": "word",
+      "ipa": "/dɪˈspærəti/",
+      "level": "C1",
+      "topic": "Society and Culture",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "noun",
+          "meaningVi": "sự chênh lệch, bất bình đẳng",
+          "definitionEn": "a great difference, especially an unfair one",
+          "examples": [
+            {
+              "en": "The disparity between rich and poor is growing.",
+              "vi": "Khoảng cách giữa người giàu và người nghèo đang ngày càng lớn."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "dismiss",
+      "type": "word",
+      "ipa": "/dɪsˈmɪs/",
+      "level": "B2",
+      "topic": "News and Current Affairs",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "bác bỏ, gạt đi",
+          "definitionEn": "to refuse to consider something seriously",
+          "examples": [
+            {
+              "en": "The government dismissed the report as inaccurate.",
+              "vi": "Chính phủ bác bỏ bản báo cáo vì cho là không chính xác."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "elaborate",
+      "type": "word",
+      "ipa": "/ɪˈlæbəreɪt/",
+      "level": "C1",
+      "topic": "History and Education",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "trình bày chi tiết hơn",
+          "definitionEn": "to give more details about something",
+          "examples": [
+            {
+              "en": "Could you elaborate on that point?",
+              "vi": "Bạn có thể nói rõ hơn về điểm đó không?"
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "elusive",
+      "type": "word",
+      "ipa": "/ɪˈluːsɪv/",
+      "level": "C1",
+      "topic": "Psychology",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "khó nắm bắt, khó đạt được",
+          "definitionEn": "difficult to find, achieve or describe",
+          "examples": [
+            {
+              "en": "Success remained elusive for the young team.",
+              "vi": "Thành công vẫn khó nắm bắt với đội trẻ này."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "emerge",
+      "type": "word",
+      "ipa": "/ɪˈmɜːdʒ/",
+      "level": "B2",
+      "topic": "Science and Technology",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "nổi lên, xuất hiện",
+          "definitionEn": "to appear or become known",
+          "examples": [
+            {
+              "en": "New evidence emerged during the investigation.",
+              "vi": "Bằng chứng mới xuất hiện trong quá trình điều tra."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "endorse",
+      "type": "word",
+      "ipa": "/ɪnˈdɔːs/",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "tán thành, ủng hộ công khai",
+          "definitionEn": "to say publicly that you support someone or something",
+          "examples": [
+            {
+              "en": "Several doctors have endorsed the new guidelines.",
+              "vi": "Nhiều bác sĩ đã công khai ủng hộ bộ hướng dẫn mới."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "enhance",
+      "type": "word",
+      "ipa": "/ɪnˈhɑːns/",
+      "level": "B2",
+      "topic": "Personal Development",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "nâng cao, cải thiện",
+          "definitionEn": "to improve the quality or value of something",
+          "examples": [
+            {
+              "en": "Regular exercise can enhance your concentration.",
+              "vi": "Tập thể dục đều đặn có thể nâng cao khả năng tập trung của bạn."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "exacerbate",
+      "type": "word",
+      "ipa": "/ɪɡˈzæsəbeɪt/",
+      "level": "C1",
+      "topic": "Science and Technology",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "làm trầm trọng thêm",
+          "definitionEn": "to make a problem worse",
+          "examples": [
+            {
+              "en": "High prices have exacerbated the housing crisis.",
+              "vi": "Giá cao làm cuộc khủng hoảng nhà ở trầm trọng thêm."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "explicit",
+      "type": "word",
+      "ipa": "/ɪkˈsplɪsɪt/",
+      "level": "C1",
+      "topic": "History and Education",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "rõ ràng, minh bạch",
+          "definitionEn": "clearly and fully expressed, leaving no doubt",
+          "examples": [
+            {
+              "en": "The rules are explicit about what is not allowed.",
+              "vi": "Các quy định nêu rõ điều gì không được phép."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "feasible",
+      "type": "word",
+      "ipa": "/ˈfiːzəbl/",
+      "level": "C1",
+      "topic": "Business and Economics",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "khả thi",
+          "definitionEn": "possible and likely to be achieved",
+          "examples": [
+            {
+              "en": "Is it feasible to finish the project by June?",
+              "vi": "Hoàn thành dự án trước tháng Sáu có khả thi không?"
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "fluctuate",
+      "type": "word",
+      "ipa": "/ˈflʌktʃueɪt/",
+      "level": "C1",
+      "topic": "Business and Economics",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "dao động, lên xuống thất thường",
+          "definitionEn": "to change often, especially in amount or level",
+          "examples": [
+            {
+              "en": "Oil prices fluctuate depending on supply.",
+              "vi": "Giá dầu dao động tuỳ theo nguồn cung."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "formidable",
+      "type": "word",
+      "ipa": "/ˈfɔːmɪdəbl/",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "đáng gờm, ghê gớm",
+          "definitionEn": "causing fear or respect because of being powerful or difficult",
+          "examples": [
+            {
+              "en": "They face a formidable challenge in the final.",
+              "vi": "Họ phải đối mặt với thử thách đáng gờm ở trận chung kết."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "hinder",
+      "type": "word",
+      "ipa": "/ˈhɪndə/",
+      "level": "C1",
+      "topic": "Personal Development",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "cản trở",
+          "definitionEn": "to make it more difficult for something to happen",
+          "examples": [
+            {
+              "en": "Fear of failure can hinder progress.",
+              "vi": "Nỗi sợ thất bại có thể cản trở sự tiến bộ."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "implication",
+      "type": "word",
+      "ipa": "/ˌɪmplɪˈkeɪʃn/",
+      "level": "C1",
+      "topic": "History and Education",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "noun",
+          "meaningVi": "hàm ý, hệ quả",
+          "definitionEn": "a possible effect or something suggested but not stated",
+          "examples": [
+            {
+              "en": "The findings have serious implications for public health.",
+              "vi": "Những phát hiện này có hệ quả nghiêm trọng đối với sức khoẻ cộng đồng."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "imply",
+      "type": "word",
+      "ipa": "/ɪmˈplaɪ/",
+      "level": "B2",
+      "topic": "History and Education",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "ngụ ý",
+          "definitionEn": "to suggest something without saying it directly",
+          "examples": [
+            {
+              "en": "Are you implying that I made a mistake?",
+              "vi": "Bạn đang ngụ ý rằng tôi đã mắc lỗi à?"
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "inherent",
+      "type": "word",
+      "ipa": "/ɪnˈhɪərənt/",
+      "level": "C1",
+      "topic": "Science and Technology",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "vốn có, cố hữu",
+          "definitionEn": "existing as a natural and permanent part of something",
+          "examples": [
+            {
+              "en": "There are inherent risks in any investment.",
+              "vi": "Mọi khoản đầu tư đều có những rủi ro vốn có."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "insight",
+      "type": "word",
+      "ipa": "/ˈɪnsaɪt/",
+      "level": "B2",
+      "topic": "Psychology",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "noun",
+          "meaningVi": "sự thấu hiểu, cái nhìn sâu sắc",
+          "definitionEn": "a clear understanding of something complex",
+          "examples": [
+            {
+              "en": "The book gives valuable insights into how habits form.",
+              "vi": "Cuốn sách mang lại những hiểu biết quý giá về cách thói quen hình thành."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "integrate",
+      "type": "word",
+      "ipa": "/ˈɪntɪɡreɪt/",
+      "level": "C1",
+      "topic": "Society and Culture",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "hoà nhập, tích hợp",
+          "definitionEn": "to combine two or more things so that they work together",
+          "examples": [
+            {
+              "en": "Schools help immigrant children integrate into society.",
+              "vi": "Trường học giúp trẻ em nhập cư hoà nhập với xã hội."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "intrinsic",
+      "type": "word",
+      "ipa": "/ɪnˈtrɪnzɪk/",
+      "level": "C1",
+      "topic": "Psychology",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "nội tại, bên trong",
+          "definitionEn": "belonging naturally to something; coming from inside",
+          "examples": [
+            {
+              "en": "Intrinsic motivation lasts longer than rewards.",
+              "vi": "Động lực nội tại bền hơn phần thưởng."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "legitimate",
+      "type": "word",
+      "ipa": "/lɪˈdʒɪtɪmət/",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "chính đáng, hợp pháp",
+          "definitionEn": "reasonable and acceptable, or allowed by law",
+          "examples": [
+            {
+              "en": "She raised a legitimate concern about safety.",
+              "vi": "Cô ấy nêu ra một mối lo chính đáng về an toàn."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "moderate",
+      "type": "word",
+      "ipa": "/ˈmɒdərət/",
+      "level": "B2",
+      "topic": "Society and Culture",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "vừa phải, ôn hoà",
+          "definitionEn": "not extreme; within reasonable limits",
+          "examples": [
+            {
+              "en": "Moderate exercise is good for the heart.",
+              "vi": "Tập thể dục vừa phải tốt cho tim."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "obsolete",
+      "type": "word",
+      "ipa": "/ˈɒbsəliːt/",
+      "level": "C1",
+      "topic": "Science and Technology",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "lỗi thời, không còn dùng",
+          "definitionEn": "no longer used because something better exists",
+          "examples": [
+            {
+              "en": "Many office skills are becoming obsolete.",
+              "vi": "Nhiều kỹ năng văn phòng đang trở nên lỗi thời."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "overwhelming",
+      "type": "word",
+      "ipa": "/ˌəʊvəˈwelmɪŋ/",
+      "level": "C1",
+      "topic": "Psychology",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "quá sức, áp đảo",
+          "definitionEn": "so strong or great that it is hard to deal with",
+          "examples": [
+            {
+              "en": "The amount of information online can be overwhelming.",
+              "vi": "Lượng thông tin trên mạng có thể khiến người ta choáng ngợp."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "paradox",
+      "type": "word",
+      "ipa": "/ˈpærədɒks/",
+      "level": "C1",
+      "topic": "History and Education",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "noun",
+          "meaningVi": "nghịch lý",
+          "definitionEn": "a situation that seems strange because it has contradictory parts",
+          "examples": [
+            {
+              "en": "It's a paradox that we feel lonelier in a connected world.",
+              "vi": "Thật nghịch lý là chúng ta lại thấy cô đơn hơn trong một thế giới kết nối."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "perceive",
+      "type": "word",
+      "ipa": "/pəˈsiːv/",
+      "level": "C1",
+      "topic": "Psychology",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "nhận thức, nhìn nhận",
+          "definitionEn": "to understand or think about something in a particular way",
+          "examples": [
+            {
+              "en": "Many people perceive remote work as less productive.",
+              "vi": "Nhiều người cho rằng làm việc từ xa kém hiệu quả hơn."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "pervasive",
+      "type": "word",
+      "ipa": "/pəˈveɪsɪv/",
+      "level": "C1",
+      "topic": "Society and Culture",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "lan rộng khắp nơi",
+          "definitionEn": "present or noticeable everywhere",
+          "examples": [
+            {
+              "en": "Advertising has become pervasive in daily life.",
+              "vi": "Quảng cáo đã len vào mọi ngóc ngách của đời sống hằng ngày."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "pledge",
+      "type": "word",
+      "ipa": "/pledʒ/",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "cam kết",
+          "definitionEn": "to promise formally to do something",
+          "examples": [
+            {
+              "en": "The company pledged to cut emissions by half.",
+              "vi": "Công ty cam kết cắt giảm một nửa lượng khí thải."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "predominantly",
+      "type": "word",
+      "ipa": "/prɪˈdɒmɪnəntli/",
+      "level": "C1",
+      "topic": "Society and Culture",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "adverb",
+          "meaningVi": "chủ yếu, phần lớn",
+          "definitionEn": "mostly or mainly",
+          "examples": [
+            {
+              "en": "The audience was predominantly young.",
+              "vi": "Khán giả phần lớn là người trẻ."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "provoke",
+      "type": "word",
+      "ipa": "/prəˈvəʊk/",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "gây ra (phản ứng), khiêu khích",
+          "definitionEn": "to cause a reaction, especially a strong or negative one",
+          "examples": [
+            {
+              "en": "The comment provoked an angry response.",
+              "vi": "Lời bình luận đó gây ra phản ứng giận dữ."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "rational",
+      "type": "word",
+      "ipa": "/ˈræʃnəl/",
+      "level": "C1",
+      "topic": "Psychology",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "hợp lý, lý trí",
+          "definitionEn": "based on reason rather than emotions",
+          "examples": [
+            {
+              "en": "There must be a rational explanation for this.",
+              "vi": "Chắc chắn phải có một lời giải thích hợp lý cho chuyện này."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "reinforce",
+      "type": "word",
+      "ipa": "/ˌriːɪnˈfɔːs/",
+      "level": "C1",
+      "topic": "History and Education",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "củng cố, làm vững chắc thêm",
+          "definitionEn": "to make an idea, feeling or system stronger",
+          "examples": [
+            {
+              "en": "The results reinforce our earlier findings.",
+              "vi": "Kết quả này củng cố thêm những phát hiện trước đó của chúng tôi."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "reluctant",
+      "type": "word",
+      "ipa": "/rɪˈlʌktənt/",
+      "level": "B2",
+      "topic": "Psychology",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "miễn cưỡng, ngần ngại",
+          "definitionEn": "not willing to do something and therefore slow to do it",
+          "examples": [
+            {
+              "en": "Many people are reluctant to change jobs.",
+              "vi": "Nhiều người ngần ngại chuyện đổi việc."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "scepticism",
+      "type": "word",
+      "ipa": "/ˈskeptɪsɪzəm/",
+      "level": "C1",
+      "topic": "Science and Technology",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "noun",
+          "meaningVi": "sự hoài nghi",
+          "definitionEn": "a doubting attitude towards claims that are not proved",
+          "examples": [
+            {
+              "en": "There is growing scepticism about the claims.",
+              "vi": "Ngày càng có nhiều hoài nghi về những tuyên bố này."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "shed light on",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Science and Technology",
+      "tags": [
+        "collocation",
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "làm sáng tỏ",
+          "definitionEn": "to help explain something that was not clear",
+          "examples": [
+            {
+              "en": "The study sheds new light on how memory works.",
+              "vi": "Nghiên cứu làm sáng tỏ thêm cách trí nhớ vận hành."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "stem from",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Psychology",
+      "tags": [
+        "phrasal verb",
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "bắt nguồn từ",
+          "definitionEn": "to be caused by something",
+          "examples": [
+            {
+              "en": "Her anxiety stems from a lack of confidence.",
+              "vi": "Sự lo âu của cô ấy bắt nguồn từ thiếu tự tin."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "stringent",
+      "type": "word",
+      "ipa": "/ˈstrɪndʒənt/",
+      "level": "C1",
+      "topic": "Business and Economics",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "nghiêm ngặt",
+          "definitionEn": "strict and demanding, especially of rules",
+          "examples": [
+            {
+              "en": "The country has stringent rules on data protection.",
+              "vi": "Quốc gia này có quy định nghiêm ngặt về bảo vệ dữ liệu."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "subsequent",
+      "type": "word",
+      "ipa": "/ˈsʌbsɪkwənt/",
+      "level": "C1",
+      "topic": "History and Education",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "tiếp theo, sau đó",
+          "definitionEn": "happening or coming after something",
+          "examples": [
+            {
+              "en": "Subsequent research confirmed the result.",
+              "vi": "Các nghiên cứu sau đó đã xác nhận kết quả này."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "substantial",
+      "type": "word",
+      "ipa": "/səbˈstænʃl/",
+      "level": "B2",
+      "topic": "Business and Economics",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "đáng kể, lớn",
+          "definitionEn": "large in amount or importance",
+          "examples": [
+            {
+              "en": "She made a substantial contribution to the project.",
+              "vi": "Cô ấy có đóng góp đáng kể cho dự án."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "susceptible",
+      "type": "word",
+      "ipa": "/səˈseptəbl/",
+      "level": "C1",
+      "topic": "Science and Technology",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "dễ bị ảnh hưởng, dễ mắc",
+          "definitionEn": "easily influenced or harmed by something",
+          "examples": [
+            {
+              "en": "Older people are more susceptible to infection.",
+              "vi": "Người lớn tuổi dễ bị nhiễm trùng hơn."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "sustainable",
+      "type": "word",
+      "ipa": "/səˈsteɪnəbl/",
+      "level": "B2",
+      "topic": "Science and Technology",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "bền vững",
+          "definitionEn": "able to continue over time without harming the environment",
+          "examples": [
+            {
+              "en": "We need more sustainable sources of energy.",
+              "vi": "Chúng ta cần những nguồn năng lượng bền vững hơn."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "tangible",
+      "type": "word",
+      "ipa": "/ˈtændʒəbl/",
+      "level": "C1",
+      "topic": "Business and Economics",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "hữu hình, cụ thể",
+          "definitionEn": "clear enough to be seen, felt or measured",
+          "examples": [
+            {
+              "en": "We haven't seen any tangible benefits yet.",
+              "vi": "Chúng tôi chưa thấy lợi ích cụ thể nào."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "tedious",
+      "type": "word",
+      "ipa": "/ˈtiːdiəs/",
+      "level": "C1",
+      "topic": "Personal Development",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "tẻ nhạt, nhàm chán",
+          "definitionEn": "boring and lasting a long time",
+          "examples": [
+            {
+              "en": "Data entry can be a tedious task.",
+              "vi": "Nhập dữ liệu có thể là công việc tẻ nhạt."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "thrive",
+      "type": "word",
+      "ipa": "/θraɪv/",
+      "level": "B2",
+      "topic": "Personal Development",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "phát triển mạnh, thịnh vượng",
+          "definitionEn": "to grow or develop well and be successful",
+          "examples": [
+            {
+              "en": "Some people thrive under pressure.",
+              "vi": "Có người làm việc tốt hơn khi chịu áp lực."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "tolerate",
+      "type": "word",
+      "ipa": "/ˈtɒləreɪt/",
+      "level": "B2",
+      "topic": "Society and Culture",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "chịu đựng, dung thứ",
+          "definitionEn": "to accept something unpleasant without complaint",
+          "examples": [
+            {
+              "en": "The school will not tolerate bullying.",
+              "vi": "Nhà trường sẽ không dung thứ cho nạn bắt nạt."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "transparent",
+      "type": "word",
+      "ipa": "/trænsˈpærənt/",
+      "level": "C1",
+      "topic": "Business and Economics",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "minh bạch",
+          "definitionEn": "open and honest, with nothing hidden",
+          "examples": [
+            {
+              "en": "Companies should be transparent about how they use data.",
+              "vi": "Các công ty nên minh bạch về cách họ dùng dữ liệu."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "underlying",
+      "type": "word",
+      "ipa": "/ˌʌndəˈlaɪɪŋ/",
+      "level": "C1",
+      "topic": "Psychology",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "tiềm ẩn, cơ bản",
+          "definitionEn": "real but not obvious; forming the basis of something",
+          "examples": [
+            {
+              "en": "We need to address the underlying causes of stress.",
+              "vi": "Chúng ta cần giải quyết các nguyên nhân tiềm ẩn của căng thẳng."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "volatile",
+      "type": "word",
+      "ipa": "/ˈvɒlətaɪl/",
+      "level": "C1",
+      "topic": "Business and Economics",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "biến động mạnh, bất ổn",
+          "definitionEn": "likely to change suddenly and unpredictably",
+          "examples": [
+            {
+              "en": "The stock market remains volatile.",
+              "vi": "Thị trường chứng khoán vẫn biến động mạnh."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "vulnerable",
+      "type": "word",
+      "ipa": "/ˈvʌlnərəbl/",
+      "level": "B2",
+      "topic": "Society and Culture",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "dễ bị tổn thương",
+          "definitionEn": "easily harmed or attacked",
+          "examples": [
+            {
+              "en": "Children are especially vulnerable to online risks.",
+              "vi": "Trẻ em đặc biệt dễ bị tổn thương trước các rủi ro trên mạng."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "warrant",
+      "type": "word",
+      "ipa": "/ˈwɒrənt/",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "đáng được, biện minh cho",
+          "definitionEn": "to be a good enough reason for something",
+          "examples": [
+            {
+              "en": "The situation warrants further investigation.",
+              "vi": "Tình hình này đáng được điều tra thêm."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "withstand",
+      "type": "word",
+      "ipa": "/wɪðˈstænd/",
+      "level": "C1",
+      "topic": "Science and Technology",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "chịu được, chống chọi",
+          "definitionEn": "to resist something without being damaged",
+          "examples": [
+            {
+              "en": "The bridge was designed to withstand earthquakes.",
+              "vi": "Cây cầu được thiết kế để chịu được động đất."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "play a role in",
+      "type": "collocation",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Society and Culture",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "đóng vai trò trong",
+          "definitionEn": "to have an influence on something",
+          "examples": [
+            {
+              "en": "Diet plays a major role in mental health.",
+              "vi": "Chế độ ăn đóng vai trò lớn đối với sức khoẻ tinh thần."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "raise awareness",
+      "type": "collocation",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Society and Culture",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "nâng cao nhận thức",
+          "definitionEn": "to make people more aware of a problem",
+          "examples": [
+            {
+              "en": "The campaign aims to raise awareness of online scams.",
+              "vi": "Chiến dịch nhằm nâng cao nhận thức về lừa đảo trực tuyến."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "take into account",
+      "type": "collocation",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Business and Economics",
+      "tags": [
+        "collocation",
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "tính đến, xét đến",
+          "definitionEn": "to consider something when making a decision",
+          "examples": [
+            {
+              "en": "You must take the cost into account.",
+              "vi": "Bạn phải tính đến chi phí."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "come to terms with",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Psychology",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "chấp nhận (một thực tế khó)",
+          "definitionEn": "to learn to accept something difficult",
+          "examples": [
+            {
+              "en": "It took him years to come to terms with the loss.",
+              "vi": "Anh ấy mất nhiều năm mới chấp nhận được mất mát đó."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "a vicious circle",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Psychology",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "vòng luẩn quẩn",
+          "definitionEn": "a situation in which one problem causes another that makes the first worse",
+          "examples": [
+            {
+              "en": "Stress leads to poor sleep, which causes more stress: a vicious circle.",
+              "vi": "Căng thẳng gây mất ngủ, mất ngủ lại gây thêm căng thẳng: một vòng luẩn quẩn."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "reach a compromise",
+      "type": "collocation",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Business and Economics",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "đạt được thoả hiệp",
+          "definitionEn": "to agree on something by each side giving up part of what it wanted",
+          "examples": [
+            {
+              "en": "After long talks, both sides reached a compromise.",
+              "vi": "Sau các cuộc đàm phán dài, hai bên đã đạt được thoả hiệp."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "in the long run",
+      "type": "collocation",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Business and Economics",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "về lâu dài",
+          "definitionEn": "over a long period of time in the future",
+          "examples": [
+            {
+              "en": "Saving now will pay off in the long run.",
+              "vi": "Tiết kiệm bây giờ sẽ có lợi về lâu dài."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "take a toll on",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Psychology",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "gây tổn hại cho",
+          "definitionEn": "to have a harmful effect on something over time",
+          "examples": [
+            {
+              "en": "Long working hours take a toll on your health.",
+              "vi": "Làm việc nhiều giờ gây tổn hại cho sức khoẻ của bạn."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "make headway",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Business and Economics",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "đạt được tiến triển",
+          "definitionEn": "to make progress, especially when it is difficult",
+          "examples": [
+            {
+              "en": "We are finally making headway on the project.",
+              "vi": "Cuối cùng chúng tôi cũng đạt được tiến triển với dự án."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "heated debate",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "cuộc tranh luận gay gắt",
+          "definitionEn": "an argument in which people feel strongly",
+          "examples": [
+            {
+              "en": "The proposal sparked a heated debate in parliament.",
+              "vi": "Đề xuất đã châm ngòi cho cuộc tranh luận gay gắt tại quốc hội."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "gain momentum",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "có đà phát triển",
+          "definitionEn": "to develop faster and become stronger",
+          "examples": [
+            {
+              "en": "The movement is gaining momentum across the country.",
+              "vi": "Phong trào đang có đà phát triển trên khắp cả nước."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "fall short of",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Business and Economics",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "không đạt được",
+          "definitionEn": "to fail to reach a standard or target",
+          "examples": [
+            {
+              "en": "Sales fell short of expectations.",
+              "vi": "Doanh số không đạt kỳ vọng."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "a steep learning curve",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Personal Development",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "giai đoạn học hỏi rất dốc",
+          "definitionEn": "a situation where you must learn a lot quickly",
+          "examples": [
+            {
+              "en": "The new software has a steep learning curve.",
+              "vi": "Phần mềm mới đòi hỏi phải học rất nhiều lúc đầu."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "raise concerns",
+      "type": "collocation",
+      "ipa": "",
+      "level": "B2",
+      "topic": "News and Current Affairs",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "gây lo ngại",
+          "definitionEn": "to cause people to feel worried about something",
+          "examples": [
+            {
+              "en": "The study raises concerns about screen time.",
+              "vi": "Nghiên cứu gây lo ngại về thời gian dùng màn hình."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "meet the demand",
+      "type": "collocation",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Business and Economics",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "đáp ứng nhu cầu",
+          "definitionEn": "to supply as much as people want",
+          "examples": [
+            {
+              "en": "Factories are struggling to meet the demand.",
+              "vi": "Các nhà máy đang chật vật đáp ứng nhu cầu."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "in the wake of",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "sau, hậu quả của",
+          "definitionEn": "as a result of something that has just happened",
+          "examples": [
+            {
+              "en": "In the wake of the scandal, he resigned.",
+              "vi": "Sau vụ bê bối, ông ấy từ chức."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "a wide range of",
+      "type": "collocation",
+      "ipa": "",
+      "level": "B2",
+      "topic": "History and Education",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "nhiều loại, đa dạng",
+          "definitionEn": "many different kinds of something",
+          "examples": [
+            {
+              "en": "The course covers a wide range of topics.",
+              "vi": "Khoá học bao gồm nhiều chủ đề khác nhau."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "bring about change",
+      "type": "collocation",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Society and Culture",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "tạo ra thay đổi",
+          "definitionEn": "to cause a change to happen",
+          "examples": [
+            {
+              "en": "Technology can bring about real social change.",
+              "vi": "Công nghệ có thể tạo ra thay đổi xã hội thực sự."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "have a profound effect on",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Psychology",
+      "tags": [
+        "collocation",
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "tác động sâu sắc đến",
+          "definitionEn": "to influence something very strongly",
+          "examples": [
+            {
+              "en": "Childhood experiences have a profound effect on adult life.",
+              "vi": "Trải nghiệm thời thơ ấu tác động sâu sắc đến cuộc sống trưởng thành."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "pay lip service to",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "nói suông, chỉ nói mà không làm",
+          "definitionEn": "to say you support something without really doing anything",
+          "examples": [
+            {
+              "en": "Many firms only pay lip service to sustainability.",
+              "vi": "Nhiều công ty chỉ nói suông về tính bền vững."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "hold true",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "History and Education",
+      "tags": [
+        "collocation",
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "vẫn đúng, còn giá trị",
+          "definitionEn": "to remain valid or correct",
+          "examples": [
+            {
+              "en": "This rule does not hold true in every case.",
+              "vi": "Quy tắc này không đúng trong mọi trường hợp."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "keep pace with",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Business and Economics",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "theo kịp",
+          "definitionEn": "to move or change at the same speed as something else",
+          "examples": [
+            {
+              "en": "Wages have not kept pace with inflation.",
+              "vi": "Tiền lương không theo kịp lạm phát."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "on the verge of",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "trên bờ vực, sắp",
+          "definitionEn": "very close to something happening",
+          "examples": [
+            {
+              "en": "The company is on the verge of collapse.",
+              "vi": "Công ty đang trên bờ vực sụp đổ."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "a major breakthrough",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Science and Technology",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "bước đột phá lớn",
+          "definitionEn": "an important discovery or achievement",
+          "examples": [
+            {
+              "en": "Scientists announced a major breakthrough in cancer research.",
+              "vi": "Các nhà khoa học công bố bước đột phá lớn trong nghiên cứu ung thư."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "carry out",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Science and Technology",
+      "tags": [
+        "phrasal verb"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "tiến hành, thực hiện",
+          "definitionEn": "to do or complete a task or piece of work",
+          "examples": [
+            {
+              "en": "Researchers carried out a survey of 2,000 adults.",
+              "vi": "Các nhà nghiên cứu đã tiến hành khảo sát 2.000 người trưởng thành."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "point out",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "B2",
+      "topic": "History and Education",
+      "tags": [
+        "phrasal verb",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "chỉ ra",
+          "definitionEn": "to tell someone something they did not know or had forgotten",
+          "examples": [
+            {
+              "en": "She pointed out that the figures were wrong.",
+              "vi": "Cô ấy chỉ ra rằng các số liệu bị sai."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "bring up",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Society and Culture",
+      "tags": [
+        "phrasal verb",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "đề cập, nêu ra",
+          "definitionEn": "to start talking about a subject",
+          "examples": [
+            {
+              "en": "I didn't want to bring up the subject of money.",
+              "vi": "Tôi không muốn nhắc đến chuyện tiền bạc."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "turn out",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Personal Development",
+      "tags": [
+        "phrasal verb",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "hoá ra, rốt cuộc là",
+          "definitionEn": "to be discovered to be; to have a particular result",
+          "examples": [
+            {
+              "en": "The test turned out to be easier than expected.",
+              "vi": "Bài kiểm tra hoá ra dễ hơn dự đoán."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "set out",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Business and Economics",
+      "tags": [
+        "phrasal verb"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "trình bày, đặt ra (mục tiêu)",
+          "definitionEn": "to explain or arrange ideas clearly",
+          "examples": [
+            {
+              "en": "The report sets out three main goals.",
+              "vi": "Báo cáo đặt ra ba mục tiêu chính."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "cut back on",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Personal Development",
+      "tags": [
+        "phrasal verb",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "cắt giảm",
+          "definitionEn": "to reduce the amount of something",
+          "examples": [
+            {
+              "en": "I'm trying to cut back on sugar.",
+              "vi": "Tôi đang cố cắt giảm đường."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "look into",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "B2",
+      "topic": "News and Current Affairs",
+      "tags": [
+        "phrasal verb",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "điều tra, xem xét",
+          "definitionEn": "to investigate something",
+          "examples": [
+            {
+              "en": "The police are looking into the matter.",
+              "vi": "Cảnh sát đang điều tra vụ việc."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "deal with",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Personal Development",
+      "tags": [
+        "phrasal verb",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "giải quyết, đối phó",
+          "definitionEn": "to take action to solve a problem",
+          "examples": [
+            {
+              "en": "How do you deal with stress at work?",
+              "vi": "Bạn đối phó với căng thẳng ở nơi làm việc thế nào?"
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "back up",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "B2",
+      "topic": "History and Education",
+      "tags": [
+        "phrasal verb"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "chứng minh, ủng hộ",
+          "definitionEn": "to show that something is true",
+          "examples": [
+            {
+              "en": "The data backs up his claim.",
+              "vi": "Dữ liệu chứng minh cho khẳng định của anh ấy."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "break down",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Science and Technology",
+      "tags": [
+        "phrasal verb"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "chia nhỏ, phân tích",
+          "definitionEn": "to separate something into smaller parts",
+          "examples": [
+            {
+              "en": "Let's break the problem down into steps.",
+              "vi": "Hãy chia vấn đề thành từng bước."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "hold back",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Personal Development",
+      "tags": [
+        "phrasal verb"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "cản trở, kìm hãm",
+          "definitionEn": "to prevent someone or something from progressing",
+          "examples": [
+            {
+              "en": "Fear of public speaking is holding her back.",
+              "vi": "Nỗi sợ nói trước đám đông đang kìm hãm cô ấy."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "phase out",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Science and Technology",
+      "tags": [
+        "phrasal verb"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "loại bỏ dần",
+          "definitionEn": "to stop using something gradually",
+          "examples": [
+            {
+              "en": "Plastic bags will be phased out by 2030.",
+              "vi": "Túi nhựa sẽ bị loại bỏ dần vào năm 2030."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "step down",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [
+        "phrasal verb"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "từ chức",
+          "definitionEn": "to leave an important job or position",
+          "examples": [
+            {
+              "en": "The CEO will step down next month.",
+              "vi": "Giám đốc điều hành sẽ từ chức vào tháng sau."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "fall apart",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Psychology",
+      "tags": [
+        "phrasal verb",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "sụp đổ, tan vỡ",
+          "definitionEn": "to fail or stop working properly",
+          "examples": [
+            {
+              "en": "Their plan fell apart at the last minute.",
+              "vi": "Kế hoạch của họ đổ bể vào phút chót."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "play down",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [
+        "phrasal verb"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "xem nhẹ, hạ thấp",
+          "definitionEn": "to try to make something seem less important",
+          "examples": [
+            {
+              "en": "Officials played down the risk of infection.",
+              "vi": "Các quan chức xem nhẹ nguy cơ lây nhiễm."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "opt for",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Personal Development",
+      "tags": [
+        "phrasal verb",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "chọn",
+          "definitionEn": "to choose one thing instead of another",
+          "examples": [
+            {
+              "en": "Many students opt for online courses.",
+              "vi": "Nhiều sinh viên chọn các khoá học trực tuyến."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "get across",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Personal Development",
+      "tags": [
+        "phrasal verb",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "truyền đạt được",
+          "definitionEn": "to make people understand an idea",
+          "examples": [
+            {
+              "en": "It's hard to get my point across in English.",
+              "vi": "Tôi khó diễn đạt được ý của mình bằng tiếng Anh."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "live up to",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Personal Development",
+      "tags": [
+        "phrasal verb"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "đáp ứng được (kỳ vọng)",
+          "definitionEn": "to be as good as expected",
+          "examples": [
+            {
+              "en": "The film didn't live up to the hype.",
+              "vi": "Bộ phim không xứng với sự quảng bá rầm rộ."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "catch on",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Society and Culture",
+      "tags": [
+        "phrasal verb"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "trở nên phổ biến",
+          "definitionEn": "to become popular",
+          "examples": [
+            {
+              "en": "The idea never really caught on.",
+              "vi": "Ý tưởng đó chưa bao giờ thực sự phổ biến."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "end up",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Personal Development",
+      "tags": [
+        "phrasal verb",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "rốt cuộc, cuối cùng lại",
+          "definitionEn": "to be in a place or situation after a series of events",
+          "examples": [
+            {
+              "en": "I ended up changing my major.",
+              "vi": "Cuối cùng tôi lại đổi ngành học."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "hit the nail on the head",
+      "type": "idiom",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Society and Culture",
+      "tags": [
+        "idiom",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "nói trúng phóc",
+          "definitionEn": "to describe exactly what is causing a situation",
+          "examples": [
+            {
+              "en": "You hit the nail on the head with that comment.",
+              "vi": "Bạn nói trúng phóc với nhận xét đó."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "bite the bullet",
+      "type": "idiom",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Personal Development",
+      "tags": [
+        "idiom",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "cắn răng chịu đựng",
+          "definitionEn": "to force yourself to do something unpleasant",
+          "examples": [
+            {
+              "en": "I decided to bite the bullet and ask for feedback.",
+              "vi": "Tôi quyết định cắn răng xin phản hồi."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "a blessing in disguise",
+      "type": "idiom",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Personal Development",
+      "tags": [
+        "idiom",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "trong cái rủi có cái may",
+          "definitionEn": "something that seems bad but has good results",
+          "examples": [
+            {
+              "en": "Losing that job was a blessing in disguise.",
+              "vi": "Mất công việc đó hoá ra lại là trong cái rủi có cái may."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "the elephant in the room",
+      "type": "idiom",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Society and Culture",
+      "tags": [
+        "idiom",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "vấn đề ai cũng biết nhưng né tránh",
+          "definitionEn": "an obvious problem that nobody wants to discuss",
+          "examples": [
+            {
+              "en": "Money is the elephant in the room in this negotiation.",
+              "vi": "Tiền là vấn đề mà ai cũng né tránh trong cuộc đàm phán này."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "on the same page",
+      "type": "idiom",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Business and Economics",
+      "tags": [
+        "idiom",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "cùng quan điểm, hiểu giống nhau",
+          "definitionEn": "having the same understanding of a situation",
+          "examples": [
+            {
+              "en": "Let's make sure we're all on the same page.",
+              "vi": "Hãy đảm bảo mọi người đều hiểu giống nhau."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "get out of hand",
+      "type": "idiom",
+      "ipa": "",
+      "level": "B2",
+      "topic": "News and Current Affairs",
+      "tags": [
+        "idiom",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "vượt khỏi tầm kiểm soát",
+          "definitionEn": "to become impossible to control",
+          "examples": [
+            {
+              "en": "The protest got out of hand.",
+              "vi": "Cuộc biểu tình vượt khỏi tầm kiểm soát."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "cost an arm and a leg",
+      "type": "idiom",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Business and Economics",
+      "tags": [
+        "idiom",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "đắt cắt cổ",
+          "definitionEn": "to be very expensive",
+          "examples": [
+            {
+              "en": "Living in the city centre costs an arm and a leg.",
+              "vi": "Sống ở trung tâm thành phố đắt cắt cổ."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "break the ice",
+      "type": "idiom",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Society and Culture",
+      "tags": [
+        "idiom",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "phá vỡ sự ngượng ngùng ban đầu",
+          "definitionEn": "to make people feel more relaxed when they first meet",
+          "examples": [
+            {
+              "en": "A joke is a good way to break the ice.",
+              "vi": "Một câu đùa là cách hay để phá băng."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "call it a day",
+      "type": "idiom",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Personal Development",
+      "tags": [
+        "idiom",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "dừng lại cho hôm nay",
+          "definitionEn": "to stop working on something",
+          "examples": [
+            {
+              "en": "We've done enough. Let's call it a day.",
+              "vi": "Làm vậy đủ rồi. Hôm nay dừng ở đây nhé."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "miss the boat",
+      "type": "idiom",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Business and Economics",
+      "tags": [
+        "idiom",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "lỡ cơ hội",
+          "definitionEn": "to lose an opportunity by being too slow",
+          "examples": [
+            {
+              "en": "If we wait any longer, we'll miss the boat.",
+              "vi": "Nếu chờ lâu hơn, chúng ta sẽ lỡ mất cơ hội."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "a piece of cake",
+      "type": "idiom",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Personal Development",
+      "tags": [
+        "idiom",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "dễ như ăn bánh",
+          "definitionEn": "something very easy to do",
+          "examples": [
+            {
+              "en": "The exam was a piece of cake.",
+              "vi": "Bài thi dễ như ăn bánh."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "back to square one",
+      "type": "idiom",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Business and Economics",
+      "tags": [
+        "idiom",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "quay lại từ đầu",
+          "definitionEn": "back to the beginning after failing",
+          "examples": [
+            {
+              "en": "The deal collapsed, so we're back to square one.",
+              "vi": "Thương vụ đổ bể nên chúng tôi lại phải bắt đầu từ đầu."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "the last straw",
+      "type": "idiom",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Psychology",
+      "tags": [
+        "idiom",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "giọt nước tràn ly",
+          "definitionEn": "the final problem that makes you lose patience",
+          "examples": [
+            {
+              "en": "His rude email was the last straw.",
+              "vi": "Email thô lỗ của anh ta là giọt nước tràn ly."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "go the extra mile",
+      "type": "idiom",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Personal Development",
+      "tags": [
+        "idiom",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "nỗ lực hơn mức yêu cầu",
+          "definitionEn": "to make more effort than expected",
+          "examples": [
+            {
+              "en": "She always goes the extra mile for her clients.",
+              "vi": "Cô ấy luôn nỗ lực hơn mức yêu cầu vì khách hàng."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "in the same boat",
+      "type": "idiom",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Society and Culture",
+      "tags": [
+        "idiom",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "cùng cảnh ngộ",
+          "definitionEn": "in the same difficult situation as other people",
+          "examples": [
+            {
+              "en": "Don't worry, we're all in the same boat.",
+              "vi": "Đừng lo, chúng ta đều cùng cảnh ngộ."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "as far as I'm concerned",
+      "type": "expression",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Society and Culture",
+      "tags": [
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "theo quan điểm của tôi",
+          "definitionEn": "used to give your personal opinion",
+          "examples": [
+            {
+              "en": "As far as I'm concerned, remote work is here to stay.",
+              "vi": "Theo tôi, làm việc từ xa sẽ còn tồn tại lâu dài."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "on the one hand... on the other hand",
+      "type": "expression",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Society and Culture",
+      "tags": [
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "một mặt... mặt khác",
+          "definitionEn": "used to compare two different points of view",
+          "examples": [
+            {
+              "en": "On the one hand it's cheaper; on the other hand it's slower.",
+              "vi": "Một mặt nó rẻ hơn, mặt khác nó chậm hơn."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "to be honest",
+      "type": "expression",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Personal Development",
+      "tags": [
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "thành thật mà nói",
+          "definitionEn": "used before saying what you really think",
+          "examples": [
+            {
+              "en": "To be honest, I didn't enjoy the book.",
+              "vi": "Thành thật mà nói, tôi không thích cuốn sách đó."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "what I mean is",
+      "type": "expression",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Personal Development",
+      "tags": [
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "ý tôi là",
+          "definitionEn": "used to explain something more clearly",
+          "examples": [
+            {
+              "en": "What I mean is, we should start earlier.",
+              "vi": "Ý tôi là chúng ta nên bắt đầu sớm hơn."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "the main reason is that",
+      "type": "expression",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Society and Culture",
+      "tags": [
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "lý do chính là",
+          "definitionEn": "used to introduce your main reason",
+          "examples": [
+            {
+              "en": "The main reason is that it saves time.",
+              "vi": "Lý do chính là nó tiết kiệm thời gian."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "for instance",
+      "type": "expression",
+      "ipa": "",
+      "level": "B2",
+      "topic": "History and Education",
+      "tags": [
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "ví dụ như",
+          "definitionEn": "used to give an example",
+          "examples": [
+            {
+              "en": "Many cities, for instance Paris, are banning old cars.",
+              "vi": "Nhiều thành phố, ví dụ như Paris, đang cấm xe cũ."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "having said that",
+      "type": "expression",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Society and Culture",
+      "tags": [
+        "speaking",
+        "linking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "dù vậy",
+          "definitionEn": "used to introduce a contrasting point",
+          "examples": [
+            {
+              "en": "It's expensive. Having said that, it's worth it.",
+              "vi": "Nó đắt. Dù vậy, nó xứng đáng."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "all things considered",
+      "type": "expression",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Society and Culture",
+      "tags": [
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "xét mọi mặt",
+          "definitionEn": "used to give a conclusion after thinking about everything",
+          "examples": [
+            {
+              "en": "All things considered, it was a good year.",
+              "vi": "Xét mọi mặt, đó là một năm tốt đẹp."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "if I were in your shoes",
+      "type": "expression",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Personal Development",
+      "tags": [
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "nếu tôi ở vị trí của bạn",
+          "definitionEn": "used to give advice by imagining yourself in the other person's situation",
+          "examples": [
+            {
+              "en": "If I were in your shoes, I'd accept the offer.",
+              "vi": "Nếu tôi ở vị trí của bạn, tôi sẽ nhận lời đề nghị đó."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "it goes without saying",
+      "type": "expression",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Society and Culture",
+      "tags": [
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "không cần phải nói",
+          "definitionEn": "used when something is so obvious that it need not be said",
+          "examples": [
+            {
+              "en": "It goes without saying that safety comes first.",
+              "vi": "Không cần phải nói thì an toàn luôn đặt lên hàng đầu."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "to put it another way",
+      "type": "expression",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Personal Development",
+      "tags": [
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "nói cách khác",
+          "definitionEn": "used to explain the same idea in different words",
+          "examples": [
+            {
+              "en": "To put it another way, we are running out of time.",
+              "vi": "Nói cách khác, chúng ta sắp hết thời gian."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "in a nutshell",
+      "type": "expression",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Personal Development",
+      "tags": [
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "tóm lại",
+          "definitionEn": "in a few words",
+          "examples": [
+            {
+              "en": "In a nutshell, the plan failed.",
+              "vi": "Tóm lại, kế hoạch đã thất bại."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
     }
   ]
 }

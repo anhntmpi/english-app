@@ -1,4 +1,4 @@
-# English App v1.0 (Read C1 · Speak B2)
+﻿# English App v1.0 (Read C1 · Speak B2)
 
 Ứng dụng học tiếng Anh cá nhân, chạy dạng PWA trên iPhone, dữ liệu lưu trên máy (IndexedDB).
 Kế hoạch sản phẩm: [product-plan.md](product-plan.md).
@@ -40,7 +40,7 @@ PWA và service worker cần **HTTPS**. Cách đơn giản nhất là đưa thư
 2. Bấm nút Chia sẻ → **Thêm vào MH chính**.
 3. Mở app từ Màn hình chính. App chạy offline sau lần mở đầu tiên.
 
-Lần đầu: Words → Import → chọn `starter-vocab.json` (40 từ B2–C1 mẫu). Có thể AirDrop file này vào app Tệp trên iPhone.
+Lần đầu: Words → Import → chọn `starter-vocab.json` (171 từ B2–C1: word, collocation, phrasal verb, idiom, expression). Có thể AirDrop file này vào app Tệp trên iPhone.
 
 ## Dữ liệu và backup
 
@@ -92,3 +92,4 @@ python english-app/tools/run_test.py
 Script chạy một web server cục bộ, mở `tools/test.html` bằng Edge headless và ghi kết quả vào `tools/test-result.txt`. Bài test dùng database thật của trình duyệt (profile tạm) và giả lập ngày để kiểm tra lịch ôn, chuỗi ngày, nhắc ghi âm và backup.
 
 Chưa kiểm thử tự động được: chọn file thật, ghi âm bằng micro thật, cài PWA trên iPhone. Các phần này cần thử tay trên máy.
+
