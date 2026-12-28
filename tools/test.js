@@ -101,10 +101,11 @@ async function run() {
     ok('import: rejects no words', !a.ok);
     ok('import: invalid json', !io.parseJson('{bad').ok && io.parseJson('\uFEFF{"a":1}').ok);
     a = io.analyzeVocab(starter);
-    ok('import: starter all fresh', a.ok && a.fresh.length === 40 && a.dups.length === 0 && a.errors.length === 0, `${a.fresh.length}/${a.errors.length}`);
+    ok('import: starter all fresh', a.ok && a.fresh.length === starter.words.length && a.dups.length === 0 && a.errors.length === 0, `${a.fresh.length}/${a.errors.length}`);
     ok('import: nothing written before confirm', S.words.size === 0);
     const r = await io.commitVocab(a, { addToMine: false });
-    ok('import: committed 40', r.added === 40 && S.words.size === 40 && [...S.words.values()].every((w) => !w.mine));
+    const N = starter.words.length;
+    ok('import: committed all', r.added === N && S.words.size === N && [...S.words.values()].every((w) => !w.mine));
     const multi = [...S.words.values()].find((w) => w.word === 'advocate');
     ok('import: multiple senses kept', multi.senses.length === 2 && multi.senses[1].pos === 'noun');
 
@@ -141,16 +142,19 @@ async function run() {
   /* ---------- Import UI: preview (không chọn file thật được trong headless) ---------- */
   await nav('#/import', '[data-pick]');
   ok('import view renders', text().includes('Chọn file JSON') && text().includes('vocab-list'));
+  $('[data-starter]').click();
+  ok('starter deck loads into preview', await waitFor(() => text().includes('Bộ từ mẫu') && text().includes('Xác nhận Import')));
+  ok('starter deck has no errors', text().includes(`${starter.words.length} mục`) && !/[1-9]\d*\s*lỗi, bỏ qua/.test(text()));
 
   /* ---------- Words list ---------- */
   await nav('#/words?f=all', '[data-list]');
-  ok('words all: count', text().includes('All Words (41)'), (text().match(/All Words \(\d+\)/) || [''])[0]);
-  ok('words all: + My buttons', $$('[data-add]').length === 40);
+  ok('words all: count', text().includes(`All Words (${starter.words.length + 1})`), (text().match(/All Words \(\d+\)/) || [''])[0]);
+  ok('words all: + My buttons', $$('[data-add]').length === Math.min(starter.words.length + 1, 100) - 1, $$('[data-add]').length);
   await click('[data-add]');
   ok('add to My Words', [...S.words.values()].filter((w) => w.mine).length === 2);
   const search = $('.search');
   search.value = 'giảm'; search.dispatchEvent(new Event('input')); await sleep(30);
-  ok('search by meaning', $$('[data-list] .li').length === 2 && $('[data-list]').textContent.includes('mitigate') && $('[data-list]').textContent.includes('deteriorate'), $$('[data-list] .li b').map((b) => b.textContent).join(',') + ' | ' + JSON.stringify(store.findByKey('mitigate').senses));
+  ok('search by meaning', $$('[data-list] .li').length >= 2 && $('[data-list]').textContent.includes('mitigate') && $('[data-list]').textContent.includes('deteriorate'), $$('[data-list] .li b').map((b) => b.textContent).join(',') + ' | ' + JSON.stringify(store.findByKey('mitigate').senses));
   search.value = 'zzzz'; search.dispatchEvent(new Event('input')); await sleep(30);
   ok('search empty', $('[data-list]').textContent.includes('Không tìm thấy'));
   await nav('#/words?f=mine', '[data-list]');

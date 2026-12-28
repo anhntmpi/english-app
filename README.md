@@ -40,7 +40,7 @@ PWA và service worker cần **HTTPS**. Cách đơn giản nhất là đưa thư
 2. Bấm nút Chia sẻ → **Thêm vào MH chính**.
 3. Mở app từ Màn hình chính. App chạy offline sau lần mở đầu tiên.
 
-Lần đầu: Words → Import → chọn `starter-vocab.json` (171 từ B2–C1: word, collocation, phrasal verb, idiom, expression). Có thể AirDrop file này vào app Tệp trên iPhone.
+Lần đầu: Words → Import → **Tải bộ từ mẫu** (171 từ B2–C1: word, collocation, phrasal verb, idiom, expression). App đọc `starter-vocab.json` trên server nên không cần lưu file vào iPhone.
 
 ## Dữ liệu và backup
 

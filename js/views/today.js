@@ -50,7 +50,7 @@ export function today() {
     <div class="card">
       <b>Bắt đầu</b>
       <ol class="small">
-        <li>Words → <b>Import JSON</b> (thư mục app có file mẫu <code>starter-vocab.json</code>) hoặc thêm từ thủ công.</li>
+        <li>Words → <b>Import</b> → <b>Tải bộ từ mẫu</b> (171 từ B2–C1), hoặc thêm từ thủ công.</li>
         <li>Input → thêm bài đọc, video bạn muốn xem.</li>
         <li>Speak → chọn chủ đề, copy prompt, mở ChatGPT.</li>
       </ol>

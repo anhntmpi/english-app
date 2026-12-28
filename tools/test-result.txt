@@ -1,4 +1,4 @@
-OK   first render | 7804 ms
+OK   first render | 6787 ms
 OK   srs new: due today
 OK   srs again on new: no lapse, due today
 OK   srs good new -> 1 day
@@ -23,16 +23,17 @@ OK   today: first-run card |
     
       Bắt đầu
       
-        Words → Import JSON (thư mục app có file mẫu starter-vocab.json) hoặc thêm từ thủ c
+        Words → Import → Tải bộ từ mẫu (171 từ B2–C1), hoặc thêm từ thủ công.
+        Input
 OK   today: baseline recording banner | [null,0,0]
 OK   today: no backup banner when empty
 OK   import: rejects backup file
 OK   import: rejects empty
 OK   import: rejects no words
 OK   import: invalid json
-OK   import: starter all fresh | 40/0
+OK   import: starter all fresh | 171/0
 OK   import: nothing written before confirm
-OK   import: committed 40
+OK   import: committed all
 OK   import: multiple senses kept
 OK   import2: 1 fresh, 1 dup, 4 errors | 1/1/4
 OK   import2: error reasons
@@ -42,10 +43,12 @@ OK   import2 again: nuanced now dup
 OK   import update: content replaced, headword kept | mitigate
 OK   import update: SRS, context, mine kept
 OK   import view renders
-OK   words all: count | All Words (41)
-OK   words all: + My buttons
+OK   starter deck loads into preview
+OK   starter deck has no errors
+OK   words all: count | All Words (172)
+OK   words all: + My buttons | 99
 OK   add to My Words
-OK   search by meaning | deteriorate,mitigate | [{"pos":"verb","meaningVi":"làm giảm (mới)","definitionEn":"","examples":[]}]
+OK   search by meaning | cut back on,deteriorate,mitigate | [{"pos":"verb","meaningVi":"làm giảm (mới)","definitionEn":"","examples":[]}]
 OK   search empty
 OK   my words list
 OK   editor: dup warning
@@ -122,7 +125,7 @@ OK   restore: audio restored as buffer
 OK   restore: SRS intact
 OK   restore without audio: recordings kept w/o audio
 OK   record page handles missing audio
-OK   failed restore is atomic | true 43/43
+OK   failed restore is atomic | true 174/174
 OK   export sets lastBackup
 OK   no backup banner 7 days after export | 7
 OK   backup banner 8 days after export | Nên backup dữ liệuĐã 8 ngày chưa export. Dữ liệu chỉ nằm trên máy này.📲 Trên iPhone: Safa

@@ -362,7 +362,8 @@ export function importView(ctx) {
           <div class="card">
             <p>Chọn file <code>.json</code> dạng <code>"fileType": "vocab-list"</code>. App kiểm tra và cho xem trước, chưa ghi gì cho đến khi bạn xác nhận.</p>
             ${error ? `<p class="error">${esc(error)}</p>` : ''}
-            <button class="btn primary block" data-pick>Chọn file JSON</button>
+            <button class="btn primary block" data-starter>⬇ Tải bộ từ mẫu (B2–C1)</button>
+            <button class="btn block mt" data-pick>Chọn file JSON</button>
           </div>
           <details class="card"><summary>Định dạng file</summary>
             <pre class="code">${esc(SAMPLE)}</pre>
@@ -371,18 +372,33 @@ export function importView(ctx) {
         body.querySelector('[data-pick]').addEventListener('click', async () => {
           const file = await pickFile();
           if (!file) return;
-          fileName = file.name;
           try {
-            const p = parseJson(await readFileText(file));
-            if (!p.ok) return start(p.error);
-            const a = analyzeVocab(p.data);
-            if (!a.ok) return start(a.error);
-            analysis = a;
-            preview();
+            load(file.name, await readFileText(file));
           } catch (e) {
             start(e.message);
           }
         });
+        // Bộ từ mẫu nằm cùng thư mục app, được service worker cache nên dùng được cả khi offline.
+        body.querySelector('[data-starter]').addEventListener('click', async (ev) => {
+          ev.currentTarget.disabled = true;
+          try {
+            const res = await fetch(new URL('../../starter-vocab.json', import.meta.url), { cache: 'no-cache' });
+            if (!res.ok) throw new Error(`Không tải được bộ từ mẫu (HTTP ${res.status}).`);
+            load('Bộ từ mẫu', await res.text());
+          } catch (e) {
+            start(e.message === 'Failed to fetch' ? 'Không tải được bộ từ mẫu. Kiểm tra kết nối mạng rồi thử lại.' : e.message);
+          }
+        });
+      };
+
+      const load = (name, text) => {
+        fileName = name;
+        const p = parseJson(text);
+        if (!p.ok) return start(p.error);
+        const a = analyzeVocab(p.data);
+        if (!a.ok) return start(a.error);
+        analysis = a;
+        preview();
       };
 
       const preview = () => {
