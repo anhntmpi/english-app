@@ -1,0 +1,1031 @@
+{
+  "fileType": "vocab-list",
+  "version": 1,
+  "words": [
+    {
+      "word": "mitigate",
+      "type": "word",
+      "ipa": "/ˈmɪtɪɡeɪt/",
+      "level": "C1",
+      "topic": "Science and Technology",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "giảm nhẹ, làm dịu bớt",
+          "definitionEn": "to make something less harmful, serious or painful",
+          "examples": [
+            {
+              "en": "Cities are planting trees to mitigate the effects of heatwaves.",
+              "vi": "Các thành phố đang trồng cây để giảm nhẹ tác động của các đợt nắng nóng."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "undermine",
+      "type": "word",
+      "ipa": "/ˌʌndəˈmaɪn/",
+      "level": "C1",
+      "topic": "Society and Culture",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "làm suy yếu, phá hoại dần",
+          "definitionEn": "to gradually make something weaker or less effective",
+          "examples": [
+            {
+              "en": "Constant criticism can undermine a child's confidence.",
+              "vi": "Bị chỉ trích liên tục có thể làm suy yếu sự tự tin của trẻ."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "plausible",
+      "type": "word",
+      "ipa": "/ˈplɔːzəbl/",
+      "level": "C1",
+      "topic": "Psychology",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "nghe có lý, hợp lý",
+          "definitionEn": "seeming likely to be true or reasonable",
+          "examples": [
+            {
+              "en": "It's a plausible explanation, but there's no evidence for it.",
+              "vi": "Đó là một lời giải thích nghe có lý, nhưng không có bằng chứng."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "ambiguous",
+      "type": "word",
+      "ipa": "/æmˈbɪɡjuəs/",
+      "level": "C1",
+      "topic": "History and Education",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "mơ hồ, có thể hiểu nhiều nghĩa",
+          "definitionEn": "having more than one possible meaning; not clear",
+          "examples": [
+            {
+              "en": "The wording of the law is ambiguous.",
+              "vi": "Cách diễn đạt của điều luật này mơ hồ."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "scrutiny",
+      "type": "word",
+      "ipa": "/ˈskruːtɪni/",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "noun",
+          "meaningVi": "sự xem xét kỹ lưỡng, giám sát chặt",
+          "definitionEn": "careful and detailed examination",
+          "examples": [
+            {
+              "en": "The company's finances are under close scrutiny.",
+              "vi": "Tình hình tài chính của công ty đang bị giám sát chặt chẽ."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "inevitable",
+      "type": "word",
+      "ipa": "/ɪnˈevɪtəbl/",
+      "level": "B2",
+      "topic": "Society and Culture",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "không thể tránh khỏi",
+          "definitionEn": "certain to happen and impossible to avoid",
+          "examples": [
+            {
+              "en": "Some job losses are inevitable as technology changes.",
+              "vi": "Một số việc làm bị mất là không thể tránh khỏi khi công nghệ thay đổi."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "profound",
+      "type": "word",
+      "ipa": "/prəˈfaʊnd/",
+      "level": "C1",
+      "topic": "Personal Development",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "sâu sắc, to lớn",
+          "definitionEn": "very great or intense; showing deep understanding",
+          "examples": [
+            {
+              "en": "The internet has had a profound impact on how we learn.",
+              "vi": "Internet đã tác động sâu sắc đến cách chúng ta học."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "nuance",
+      "type": "word",
+      "ipa": "/ˈnjuːɑːns/",
+      "level": "C1",
+      "topic": "Society and Culture",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "noun",
+          "meaningVi": "sắc thái tinh tế",
+          "definitionEn": "a very small difference in meaning, feeling or tone",
+          "examples": [
+            {
+              "en": "Translation often loses the nuances of the original.",
+              "vi": "Bản dịch thường làm mất đi những sắc thái của bản gốc."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "advocate",
+      "type": "word",
+      "ipa": "/ˈædvəkeɪt/",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "ủng hộ, chủ trương",
+          "definitionEn": "to publicly support a particular policy or way of doing things",
+          "examples": [
+            {
+              "en": "Many doctors advocate a four-day working week.",
+              "vi": "Nhiều bác sĩ ủng hộ tuần làm việc bốn ngày."
+            }
+          ]
+        },
+        {
+          "pos": "noun",
+          "meaningVi": "người ủng hộ",
+          "definitionEn": "a person who publicly supports an idea or policy",
+          "examples": [
+            {
+              "en": "She is a strong advocate of online education.",
+              "vi": "Cô ấy là người ủng hộ mạnh mẽ giáo dục trực tuyến."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "compelling",
+      "type": "word",
+      "ipa": "/kəmˈpelɪŋ/",
+      "level": "C1",
+      "topic": "Business and Economics",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "thuyết phục, hấp dẫn",
+          "definitionEn": "so strong or interesting that you have to believe it or pay attention",
+          "examples": [
+            {
+              "en": "The study offers compelling evidence that sleep affects memory.",
+              "vi": "Nghiên cứu đưa ra bằng chứng thuyết phục rằng giấc ngủ ảnh hưởng đến trí nhớ."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "deteriorate",
+      "type": "word",
+      "ipa": "/dɪˈtɪəriəreɪt/",
+      "level": "C1",
+      "topic": "Science and Technology",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "xấu đi, suy giảm",
+          "definitionEn": "to become worse",
+          "examples": [
+            {
+              "en": "Air quality deteriorates sharply in winter.",
+              "vi": "Chất lượng không khí xấu đi rõ rệt vào mùa đông."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "unprecedented",
+      "type": "word",
+      "ipa": "/ʌnˈpresɪdentɪd/",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "chưa từng có",
+          "definitionEn": "never having happened or existed before",
+          "examples": [
+            {
+              "en": "The pandemic caused unprecedented disruption.",
+              "vi": "Đại dịch gây ra sự xáo trộn chưa từng có."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "resilience",
+      "type": "word",
+      "ipa": "/rɪˈzɪliəns/",
+      "level": "C1",
+      "topic": "Psychology",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "noun",
+          "meaningVi": "khả năng phục hồi, sức bật",
+          "definitionEn": "the ability to recover quickly from difficulties",
+          "examples": [
+            {
+              "en": "Resilience can be learned, not just inherited.",
+              "vi": "Khả năng phục hồi có thể học được, không chỉ do bẩm sinh."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "bias",
+      "type": "word",
+      "ipa": "/ˈbaɪəs/",
+      "level": "B2",
+      "topic": "Psychology",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "noun",
+          "meaningVi": "thiên kiến, định kiến",
+          "definitionEn": "a tendency to favour one person, group or idea unfairly",
+          "examples": [
+            {
+              "en": "We all have unconscious biases.",
+              "vi": "Ai trong chúng ta cũng có những thiên kiến vô thức."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "incentive",
+      "type": "word",
+      "ipa": "/ɪnˈsentɪv/",
+      "level": "B2",
+      "topic": "Business and Economics",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "noun",
+          "meaningVi": "động lực, ưu đãi khuyến khích",
+          "definitionEn": "something that encourages a person to do something",
+          "examples": [
+            {
+              "en": "Tax incentives encourage people to buy electric cars.",
+              "vi": "Ưu đãi thuế khuyến khích người dân mua xe điện."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "trade-off",
+      "type": "word",
+      "ipa": "/ˈtreɪd ɒf/",
+      "level": "C1",
+      "topic": "Business and Economics",
+      "tags": [],
+      "senses": [
+        {
+          "pos": "noun",
+          "meaningVi": "sự đánh đổi",
+          "definitionEn": "a balance between two opposing things that you accept",
+          "examples": [
+            {
+              "en": "There is always a trade-off between speed and quality.",
+              "vi": "Luôn có sự đánh đổi giữa tốc độ và chất lượng."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "notion",
+      "type": "word",
+      "ipa": "/ˈnəʊʃn/",
+      "level": "B2",
+      "topic": "History and Education",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "noun",
+          "meaningVi": "khái niệm, quan niệm",
+          "definitionEn": "an idea or belief about something",
+          "examples": [
+            {
+              "en": "The author challenges the notion that talent is fixed.",
+              "vi": "Tác giả thách thức quan niệm rằng tài năng là cố định."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "prevalent",
+      "type": "word",
+      "ipa": "/ˈprevələnt/",
+      "level": "C1",
+      "topic": "Science and Technology",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "adjective",
+          "meaningVi": "phổ biến, thịnh hành",
+          "definitionEn": "existing very commonly at a particular time or place",
+          "examples": [
+            {
+              "en": "Anxiety is increasingly prevalent among teenagers.",
+              "vi": "Lo âu ngày càng phổ biến ở thanh thiếu niên."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "contend",
+      "type": "word",
+      "ipa": "/kənˈtend/",
+      "level": "C1",
+      "topic": "History and Education",
+      "tags": [
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "verb",
+          "meaningVi": "cho rằng, khẳng định (trong tranh luận)",
+          "definitionEn": "to say that something is true, especially in an argument",
+          "examples": [
+            {
+              "en": "Critics contend that the policy will increase inequality.",
+              "vi": "Những người chỉ trích cho rằng chính sách này sẽ làm gia tăng bất bình đẳng."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "albeit",
+      "type": "word",
+      "ipa": "/ˌɔːlˈbiːɪt/",
+      "level": "C1",
+      "topic": "History and Education",
+      "tags": [
+        "academic",
+        "linking"
+      ],
+      "senses": [
+        {
+          "pos": "conjunction",
+          "meaningVi": "mặc dù, dù là",
+          "definitionEn": "although",
+          "examples": [
+            {
+              "en": "The economy is growing, albeit slowly.",
+              "vi": "Nền kinh tế đang tăng trưởng, dù là chậm."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "hence",
+      "type": "word",
+      "ipa": "/hens/",
+      "level": "C1",
+      "topic": "History and Education",
+      "tags": [
+        "academic",
+        "linking"
+      ],
+      "senses": [
+        {
+          "pos": "adverb",
+          "meaningVi": "do đó, vì vậy",
+          "definitionEn": "for this reason",
+          "examples": [
+            {
+              "en": "The data was incomplete, hence the confusion.",
+              "vi": "Dữ liệu không đầy đủ, do đó mới có sự nhầm lẫn."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "arguably",
+      "type": "word",
+      "ipa": "/ˈɑːɡjuəbli/",
+      "level": "C1",
+      "topic": "Society and Culture",
+      "tags": [
+        "hedging"
+      ],
+      "senses": [
+        {
+          "pos": "adverb",
+          "meaningVi": "có thể nói là",
+          "definitionEn": "used when giving an opinion that you think could be proved",
+          "examples": [
+            {
+              "en": "She is arguably the best writer of her generation.",
+              "vi": "Có thể nói cô ấy là nhà văn giỏi nhất thế hệ mình."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "pose a threat",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "gây ra mối đe doạ",
+          "definitionEn": "to be a possible danger to something",
+          "examples": [
+            {
+              "en": "Rising sea levels pose a serious threat to coastal cities.",
+              "vi": "Mực nước biển dâng gây ra mối đe doạ nghiêm trọng cho các thành phố ven biển."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "draw a conclusion",
+      "type": "collocation",
+      "ipa": "",
+      "level": "B2",
+      "topic": "History and Education",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "rút ra kết luận",
+          "definitionEn": "to decide what you believe after considering the facts",
+          "examples": [
+            {
+              "en": "It's too early to draw any conclusions from the data.",
+              "vi": "Còn quá sớm để rút ra bất kỳ kết luận nào từ dữ liệu."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "bear in mind",
+      "type": "collocation",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Personal Development",
+      "tags": [
+        "collocation",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "ghi nhớ, lưu ý",
+          "definitionEn": "to remember a fact that may be important",
+          "examples": [
+            {
+              "en": "Bear in mind that prices may change.",
+              "vi": "Hãy lưu ý rằng giá có thể thay đổi."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "widespread concern",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [
+        "collocation"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "mối lo ngại lan rộng",
+          "definitionEn": "worry felt by many people",
+          "examples": [
+            {
+              "en": "The decision has caused widespread concern among parents.",
+              "vi": "Quyết định này gây ra mối lo ngại lan rộng trong giới phụ huynh."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "a growing body of evidence",
+      "type": "collocation",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Science and Technology",
+      "tags": [
+        "collocation",
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "ngày càng nhiều bằng chứng",
+          "definitionEn": "an increasing amount of evidence",
+          "examples": [
+            {
+              "en": "A growing body of evidence links social media to poor sleep.",
+              "vi": "Ngày càng nhiều bằng chứng cho thấy mạng xã hội liên quan đến giấc ngủ kém."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "come up with",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Business and Economics",
+      "tags": [
+        "phrasal verb",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "nghĩ ra, đưa ra (ý tưởng)",
+          "definitionEn": "to think of an idea, plan or answer",
+          "examples": [
+            {
+              "en": "We need to come up with a better solution.",
+              "vi": "Chúng ta cần nghĩ ra một giải pháp tốt hơn."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "account for",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Business and Economics",
+      "tags": [
+        "phrasal verb",
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "chiếm (tỉ lệ)",
+          "definitionEn": "to form a particular amount or part of something",
+          "examples": [
+            {
+              "en": "Young people account for 40% of online shoppers.",
+              "vi": "Người trẻ chiếm 40% người mua sắm trực tuyến."
+            }
+          ]
+        },
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "giải thích (nguyên nhân)",
+          "definitionEn": "to be the explanation for something",
+          "examples": [
+            {
+              "en": "Stress may account for his poor performance.",
+              "vi": "Căng thẳng có thể giải thích cho kết quả kém của anh ấy."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "rule out",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [
+        "phrasal verb"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "loại trừ (khả năng)",
+          "definitionEn": "to decide that something is not possible",
+          "examples": [
+            {
+              "en": "Police have not ruled out the possibility of fraud.",
+              "vi": "Cảnh sát chưa loại trừ khả năng gian lận."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "brush up on",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Personal Development",
+      "tags": [
+        "phrasal verb",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "ôn lại, trau dồi lại",
+          "definitionEn": "to practise and improve a skill you have not used for a while",
+          "examples": [
+            {
+              "en": "I need to brush up on my English before the trip.",
+              "vi": "Tôi cần trau dồi lại tiếng Anh trước chuyến đi."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "give rise to",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Science and Technology",
+      "tags": [
+        "phrasal verb",
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "gây ra, làm nảy sinh",
+          "definitionEn": "to cause something to happen or exist",
+          "examples": [
+            {
+              "en": "The new law gave rise to a heated debate.",
+              "vi": "Luật mới làm nảy sinh một cuộc tranh luận gay gắt."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "weigh up",
+      "type": "phrasal verb",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Personal Development",
+      "tags": [
+        "phrasal verb",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "phrasal verb",
+          "meaningVi": "cân nhắc",
+          "definitionEn": "to consider the advantages and disadvantages of something",
+          "examples": [
+            {
+              "en": "You should weigh up the pros and cons before you decide.",
+              "vi": "Bạn nên cân nhắc ưu và nhược điểm trước khi quyết định."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "a double-edged sword",
+      "type": "idiom",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Science and Technology",
+      "tags": [
+        "idiom",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "con dao hai lưỡi",
+          "definitionEn": "something that has both advantages and disadvantages",
+          "examples": [
+            {
+              "en": "Social media is a double-edged sword for teenagers.",
+              "vi": "Mạng xã hội là con dao hai lưỡi đối với thanh thiếu niên."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "the tip of the iceberg",
+      "type": "idiom",
+      "ipa": "",
+      "level": "C1",
+      "topic": "News and Current Affairs",
+      "tags": [
+        "idiom"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "phần nổi của tảng băng",
+          "definitionEn": "a small part of a much larger problem",
+          "examples": [
+            {
+              "en": "The reported cases are just the tip of the iceberg.",
+              "vi": "Những vụ được báo cáo chỉ là phần nổi của tảng băng."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "on the fence",
+      "type": "idiom",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Society and Culture",
+      "tags": [
+        "idiom",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "lưỡng lự, chưa đứng về phía nào",
+          "definitionEn": "not able to decide between two choices",
+          "examples": [
+            {
+              "en": "I'm still on the fence about remote work.",
+              "vi": "Tôi vẫn còn lưỡng lự về chuyện làm việc từ xa."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "food for thought",
+      "type": "idiom",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Personal Development",
+      "tags": [
+        "idiom",
+        "speaking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "điều đáng suy ngẫm",
+          "definitionEn": "something worth thinking about carefully",
+          "examples": [
+            {
+              "en": "The article gave me a lot of food for thought.",
+              "vi": "Bài báo cho tôi nhiều điều đáng suy ngẫm."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "to some extent",
+      "type": "expression",
+      "ipa": "",
+      "level": "B2",
+      "topic": "Society and Culture",
+      "tags": [
+        "speaking",
+        "hedging"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "ở một mức độ nào đó",
+          "definitionEn": "partly, but not completely",
+          "examples": [
+            {
+              "en": "I agree with you to some extent, but...",
+              "vi": "Tôi đồng ý với bạn ở một mức độ nào đó, nhưng..."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "that being said",
+      "type": "expression",
+      "ipa": "",
+      "level": "C1",
+      "topic": "Society and Culture",
+      "tags": [
+        "speaking",
+        "linking"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "dù vậy, nói vậy nhưng",
+          "definitionEn": "used to introduce an opposite point after what was just said",
+          "examples": [
+            {
+              "en": "The job pays well. That being said, the hours are long.",
+              "vi": "Công việc trả lương tốt. Dù vậy, giờ làm rất dài."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    },
+    {
+      "word": "it's worth noting that",
+      "type": "expression",
+      "ipa": "",
+      "level": "C1",
+      "topic": "History and Education",
+      "tags": [
+        "speaking",
+        "academic"
+      ],
+      "senses": [
+        {
+          "pos": "",
+          "meaningVi": "điều đáng chú ý là",
+          "definitionEn": "used to point out an important fact",
+          "examples": [
+            {
+              "en": "It's worth noting that the study only included adults.",
+              "vi": "Điều đáng chú ý là nghiên cứu chỉ gồm người trưởng thành."
+            }
+          ]
+        }
+      ],
+      "image": "",
+      "audio": ""
+    }
+  ]
+}
