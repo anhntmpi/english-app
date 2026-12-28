@@ -1,0 +1,132 @@
+OK   first render | 7804 ms
+OK   srs new: due today
+OK   srs again on new: no lapse, due today
+OK   srs good new -> 1 day
+OK   srs good 1 -> 3 (ease 2.5) | 3
+OK   srs good 3 -> 8 | 8
+OK   srs hard: smaller, ease down | 10 2.35
+OK   srs easy: bigger, ease up | 26 2.65
+OK   srs lapse: interval 0, lapses 1, ease down
+OK   srs easy on new -> 4 days
+OK   srs max interval
+OK   srs mature >= 21
+OK   srs preview labels | {"1":"ôn lại","2":"10 ngày","3":"20 ngày","4":"26 ngày"}
+OK   util addDays across month/year
+OK   util diffDays
+OK   util normKey
+OK   util esc
+OK   util isHttpUrl
+OK   today: first-run card | 
+      Today
+      🎙 Ghi âm baseline 1 phútBản đầu tiên để so sánh tiến bộ Speaking sau mỗi 30 ngày.📲 Trên iPhone: Safari → nút Chia sẻ → Thêm vào MH chính để dùng như app.×
+      
+    
+      Bắt đầu
+      
+        Words → Import JSON (thư mục app có file mẫu starter-vocab.json) hoặc thêm từ thủ c
+OK   today: baseline recording banner | [null,0,0]
+OK   today: no backup banner when empty
+OK   import: rejects backup file
+OK   import: rejects empty
+OK   import: rejects no words
+OK   import: invalid json
+OK   import: starter all fresh | 40/0
+OK   import: nothing written before confirm
+OK   import: committed 40
+OK   import: multiple senses kept
+OK   import2: 1 fresh, 1 dup, 4 errors | 1/1/4
+OK   import2: error reasons
+OK   import2 skip: dup untouched
+OK   import2: no duplicate word created
+OK   import2 again: nuanced now dup
+OK   import update: content replaced, headword kept | mitigate
+OK   import update: SRS, context, mine kept
+OK   import view renders
+OK   words all: count | All Words (41)
+OK   words all: + My buttons
+OK   add to My Words
+OK   search by meaning | deteriorate,mitigate | [{"pos":"verb","meaningVi":"làm giảm (mới)","definitionEn":"","examples":[]}]
+OK   search empty
+OK   my words list
+OK   editor: dup warning
+OK   editor: dup blocked
+OK   editor: 2 senses
+OK   editor: add example
+OK   editor: bad url blocked
+OK   editor: saved | [{"pos":"noun","meaningVi":"sự tình cờ may mắn","definitionEn":"","examples":[{"en":"Meeting her was pure serendipity.","vi":""}]},{"pos":"","meaningVi":"","definitionEn":"luck in finding good things by chance","examples":[]}]
+OK   detail page after save
+OK   capture: dup notice
+OK   capture: saved incomplete, no meaning
+OK   capture: not in new queue without meaning
+OK   new left today | 2
+OK   study: fullscreen
+OK   study: new card shows full info
+OK   study: recall front hides answer
+OK   study: 4 grade buttons
+OK   study: finished | 3 lượt ôn · 2 từ mới
+OK   study: log saved once
+OK   study: reviews stored | 4
+OK   new left 0 after study
+OK   today: review step done
+OK   today: streak 1
+OK   day+1: 3 due | 3
+OK   day+1: streak still 1 (not studied yet)
+OK   today day+1: review not done | step   1 Review từ vựng3 thẻ đến hạn Học 
+OK   day+1: streak 2
+OK   detail: srs info + history
+OK   remove from My Words keeps card
+OK   removed word not in due
+OK   delete word: word, card, reviews gone
+OK   delete persisted
+OK   content: youtube auto video
+OK   content: bad url blocked
+OK   content saved + detail
+OK   capture from content shows source
+OK   capture from content: linked source + meaning
+OK   content detail lists word
+OK   mark done: status + log
+OK   library done tab
+OK   today: input step done
+OK   speak: 30 topics
+OK   topic ids unique
+OK   prompt content
+OK   topic page: chatgpt link
+OK   log session: asks to save expression
+OK   speak logged
+OK   topic history shows
+OK   speak list: topic tag
+OK   record due: none yet
+OK   record: next in 30
+OK   record page
+OK   record page: fullscreen
+OK   record due after 30 days
+OK   record compare with 2 | true 4
+OK   backup banner after 7 days
+OK   progress: vocab stats
+OK   progress: reading
+OK   progress: speaking
+OK   progress: time | 1921 [["review","2026-12-28",1],["review","2026-12-29",0],["input","2026-12-29",1200],["speak","2026-12-29",720]]
+OK   history grouped
+OK   history filter
+OK   settings: clamp newPerDay
+OK   backup: type + counts
+OK   backup: no audio by default
+OK   backup has separated SRS
+OK   backup with audio: base64
+OK   restore: rejects vocab file
+OK   restore: rejects junk
+OK   restore: rejects newer version
+OK   restore preview counts
+OK   restore: data back
+OK   restore: audio restored as buffer
+OK   restore: SRS intact
+OK   restore without audio: recordings kept w/o audio
+OK   record page handles missing audio
+OK   failed restore is atomic | true 43/43
+OK   export sets lastBackup
+OK   no backup banner 7 days after export | 7
+OK   backup banner 8 days after export | Nên backup dữ liệuĐã 8 ngày chưa export. Dữ liệu chỉ nằm trên máy này.📲 Trên iPhone: Safa
+OK   reload from IndexedDB
+OK   xss escaped
+OK   all routes render | 
+OK   page errors | []

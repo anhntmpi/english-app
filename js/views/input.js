@@ -1,0 +1,161 @@
+// Input: Library (To do / Done), Content Detail, Content Editor.
+import { S, saveContent, deleteContent, contentById, wordsFromContent, addLog, CONTENT_TYPES, CONTENT_TOPICS } from '../store.js';
+import { esc, uid, nowISO, fmtDay, isHttpUrl, hostOf } from '../util.js';
+import { header, empty, toast, confirmBox, sheet, opts } from '../ui.js';
+import { quickCapture } from '../capture.js';
+
+const ICON = { article: '📰', video: '▶️', podcast: '🎧' };
+
+export function library(ctx) {
+  const tab = ctx.q.s === 'done' ? 'done' : 'todo';
+  const items = S.contents.filter((c) => (tab === 'done' ? c.status === 'done' : c.status !== 'done'))
+    .sort((a, b) => (tab === 'done' ? (b.doneAt || '').localeCompare(a.doneAt || '') : (b.createdAt || '').localeCompare(a.createdAt || '')));
+  const nTodo = S.contents.filter((c) => c.status !== 'done').length;
+  const nDone = S.contents.length - nTodo;
+
+  return `
+    ${header('Input')}
+    <a class="btn primary block" href="#/content-edit">＋ Thêm bài đọc / video / podcast</a>
+    <div class="seg mt">
+      <a href="#/input" class="${tab === 'todo' ? 'on' : ''}">To do (${nTodo})</a>
+      <a href="#/input?s=done" class="${tab === 'done' ? 'on' : ''}">Done (${nDone})</a>
+    </div>
+    <div class="list">
+      ${items.length ? items.map((c) => `
+        <a class="li" href="#/content/${encodeURIComponent(c.id)}">
+          <span class="ico">${ICON[c.type] || '📄'}</span>
+          <span class="grow"><b class="one">${esc(c.title)}</b><br>
+          <span class="muted small">${[c.level, c.topic, hostOf(c.url)].filter(Boolean).map(esc).join(' · ')}${tab === 'done' && c.doneAt ? ` · ${fmtDay(c.doneAt.slice(0, 10))}` : ''}</span></span>
+          ${wordsFromContent(c.id).length ? `<span class="tag">${wordsFromContent(c.id).length} từ</span>` : ''}
+        </a>`).join('') : empty(tab === 'done' ? 'Chưa hoàn thành nội dung nào.' : 'Chưa có nội dung. Thêm link bài báo, video YouTube hoặc podcast bạn muốn học.')}
+    </div>
+    ${tab === 'todo' ? `<details class="card mt"><summary>Gợi ý nguồn B2–C1</summary><div class="small">
+      <p><b>Đọc:</b> BBC Future, The Conversation, Aeon / Psyche, The Guardian Long Read, The Atlantic, Scientific American.</p>
+      <p><b>Video:</b> Kurzgesagt, TED, Vox, The Economist, CrashCourse.</p>
+      <p><b>Podcast:</b> Hidden Brain, The Economist Podcasts, Freakonomics Radio, 6 Minute English (BBC).</p>
+      <p class="muted">Mẹo: nếu một bài khiến bạn muốn lưu hơn 15–20 từ, bài đó đang quá khó.</p>
+    </div></details>` : ''}`;
+}
+
+export function detail(ctx) {
+  const c = contentById(ctx.id);
+  if (!c) return `${header('Không tìm thấy', '#/input')}${empty('Nội dung này không còn tồn tại.')}`;
+  const words = wordsFromContent(c.id);
+  const source = { id: c.id, title: c.title, url: c.url };
+
+  return {
+    html: `
+      ${header(CONTENT_TYPES[c.type] || 'Content', c.status === 'done' ? '#/input?s=done' : '#/input')}
+      <div class="card">
+        <h3>${ICON[c.type] || ''} ${esc(c.title)}</h3>
+        <div class="muted small">${[c.level, c.topic, c.minutes ? `~${c.minutes} phút` : '', hostOf(c.url)].filter(Boolean).map(esc).join(' · ')}</div>
+        ${c.note ? `<p class="small pre">${esc(c.note)}</p>` : ''}
+        ${isHttpUrl(c.url) ? `<a class="btn primary block mt" href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">Mở ${c.type === 'video' ? 'video' : c.type === 'podcast' ? 'podcast' : 'bài viết'} ↗</a>` : ''}
+        <button class="btn block mt" data-capture>＋ Lưu từ mới từ bài này</button>
+      </div>
+      <div class="card">
+        <b>Từ đã lưu từ bài này (${words.length})</b>
+        <div class="list">${words.length ? words.map((w) => `<a class="li" href="#/word/${encodeURIComponent(w.id)}"><span class="grow"><b>${esc(w.word)}</b><br><span class="muted small one">${esc(w.context || (w.senses[0] && w.senses[0].meaningVi) || '')}</span></span></a>`).join('') : '<p class="muted small">Chưa có.</p>'}</div>
+      </div>
+      ${c.status === 'done' ? `<div class="card"><b>✓ Đã hoàn thành ${c.doneAt ? fmtDay(c.doneAt.slice(0, 10)) : ''}</b>${c.summary ? `<p class="small pre">${esc(c.summary)}</p>` : ''}
+        <button class="link small" data-undone>Chuyển lại To do</button></div>`
+        : '<button class="btn ok block" data-done>✓ Mark as Done</button>'}
+      <div class="row gap mt">
+        <a class="btn grow" href="#/content-edit/${encodeURIComponent(c.id)}">✏️ Sửa</a>
+        <button class="btn danger grow" data-del>Xoá</button>
+      </div>`,
+    mount(el) {
+      el.querySelector('[data-capture]').addEventListener('click', () => quickCapture({ source, onSaved: () => ctx.refresh() }));
+      const d = el.querySelector('[data-done]');
+      if (d) d.addEventListener('click', () => markDone(c, ctx));
+      const u = el.querySelector('[data-undone]');
+      if (u) u.addEventListener('click', async () => {
+        await saveContent({ ...c, status: 'todo' });
+        ctx.refresh();
+      });
+      el.querySelector('[data-del]').addEventListener('click', async () => {
+        if (!(await confirmBox('Xoá nội dung này?', 'Các từ đã lưu từ bài vẫn được giữ lại trong Words. Lịch sử đọc vẫn được tính.', 'Xoá', true))) return;
+        await deleteContent(c.id);
+        toast('Đã xoá');
+        ctx.go('#/input');
+      });
+    },
+  };
+}
+
+function markDone(c, ctx) {
+  return sheet(`
+    <h3>Hoàn thành</h3>
+    <form class="form" data-f>
+      <label>Thời gian (phút)<input name="minutes" type="number" inputmode="numeric" min="1" max="600" value="${c.minutes || 15}" required></label>
+      <label>Ý chính · quan điểm tác giả (không bắt buộc)<textarea name="summary" rows="4" placeholder="1–2 câu bằng tiếng Anh: bài nói gì, tác giả đứng về phía nào?"></textarea></label>
+      <div class="row gap mt"><button type="button" class="btn grow" data-close>Huỷ</button><button class="btn primary grow">Lưu</button></div>
+    </form>`, (root, close) => {
+    root.querySelector('[data-f]').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const f = e.target;
+      const minutes = Math.max(1, Math.min(600, parseInt(f.elements.minutes.value, 10) || 1));
+      const summary = f.elements.summary.value.trim().slice(0, 3000);
+      await saveContent({ ...c, status: 'done', doneAt: nowISO(), summary });
+      await addLog({ type: 'input', seconds: minutes * 60, refId: c.id, title: c.title, note: summary, topic: c.topic, contentType: c.type });
+      toast('Đã ghi nhận 👍');
+      close(true);
+      ctx.refresh();
+    });
+  });
+}
+
+export function edit(ctx) {
+  const orig = ctx.id ? contentById(ctx.id) : null;
+  if (ctx.id && !orig) return `${header('Không tìm thấy', '#/input')}${empty('Nội dung này không còn tồn tại.')}`;
+  const c = orig || { id: uid(), title: '', url: '', type: 'article', topic: '', level: 'B2', minutes: '', note: '', status: 'todo', createdAt: nowISO() };
+
+  return {
+    html: `
+      ${header(orig ? 'Sửa nội dung' : 'Thêm nội dung', orig ? `#/content/${encodeURIComponent(c.id)}` : '#/input')}
+      <form class="form card" data-f>
+        <label>URL<input name="url" type="url" inputmode="url" value="${esc(c.url)}" placeholder="https://..." autocapitalize="none"></label>
+        <label>Tiêu đề *<input name="title" required value="${esc(c.title)}"></label>
+        <div class="seg" data-type>${Object.entries(CONTENT_TYPES).map(([k, v]) => `<button type="button" data-v="${k}" class="${c.type === k ? 'on' : ''}">${ICON[k]} ${v}</button>`).join('')}</div>
+        <div class="row gap">
+          <label class="grow">Topic<select name="topic">${opts(['', ...CONTENT_TOPICS], c.topic)}</select></label>
+          <label class="w30">Level<select name="level">${opts(['B1', 'B2', 'C1', 'C2'], c.level)}</select></label>
+        </div>
+        <label>Thời lượng ước tính (phút)<input name="minutes" type="number" inputmode="numeric" min="1" max="600" value="${esc(c.minutes)}"></label>
+        <label>Ghi chú<textarea name="note" rows="2">${esc(c.note)}</textarea></label>
+        <p class="error small" data-err hidden></p>
+        <button class="btn primary block">Lưu</button>
+      </form>`,
+    mount(el) {
+      const f = el.querySelector('[data-f]');
+      let type = c.type;
+      el.querySelectorAll('[data-type] button').forEach((b) => b.addEventListener('click', () => {
+        type = b.dataset.v;
+        el.querySelectorAll('[data-type] button').forEach((x) => x.classList.toggle('on', x === b));
+      }));
+      f.elements.url.addEventListener('change', () => {
+        const u = f.elements.url.value.trim();
+        if (/youtube\.com|youtu\.be/.test(u)) {
+          type = 'video';
+          el.querySelectorAll('[data-type] button').forEach((x) => x.classList.toggle('on', x.dataset.v === 'video'));
+        }
+        if (!f.elements.title.value && isHttpUrl(u)) f.elements.title.value = hostOf(u);
+      });
+      f.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const err = el.querySelector('[data-err]');
+        const url = f.elements.url.value.trim();
+        if (url && !isHttpUrl(url)) { err.textContent = 'URL phải bắt đầu bằng http:// hoặc https://'; err.hidden = false; return; }
+        const title = f.elements.title.value.trim().slice(0, 300);
+        if (!title) return;
+        const m = parseInt(f.elements.minutes.value, 10);
+        const saved = await saveContent({
+          ...c, url, title, type, topic: f.elements.topic.value, level: f.elements.level.value,
+          minutes: m > 0 ? Math.min(600, m) : '', note: f.elements.note.value.trim().slice(0, 3000),
+        });
+        toast('Đã lưu');
+        ctx.go(`#/content/${encodeURIComponent(saved.id)}`);
+      });
+    },
+  };
+}
