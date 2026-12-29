@@ -1,5 +1,13 @@
 # Lịch sử phiên bản – English App
 
+## v1.1.2 (2026-12-29)
+
+- Sửa nút quay lại (‹) ở chi tiết từ: mở từ trong một bài (Input) thì quay lại đúng bài đó thay vì về Words. Áp dụng cả khi Sửa, Lưu, Xoá từ.
+
+## v1.1.1 (2026-12-29)
+
+- Sửa lỗi cập nhật: service worker tải file mới bỏ qua HTTP cache của host. App tự tải lại một lần khi có bản mới, không cần đóng mở nhiều lần.
+
 ## v1.1.0 (2026-12-29)
 
 - Input: nút "Lấy từ từ transcript (ChatGPT)". Dán transcript, copy prompt, dán JSON trả về, xem trước ở màn Import. Từ mới gắn nguồn và có câu ngữ cảnh. Ô transcript giới hạn 12.000 ký tự (~2000 từ).

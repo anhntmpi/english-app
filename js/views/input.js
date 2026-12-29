@@ -59,7 +59,7 @@ export function detail(ctx) {
       </div>
       <div class="card">
         <b>Từ đã lưu từ bài này (${words.length})</b>
-        <div class="list">${words.length ? words.map((w) => `<a class="li" href="#/word/${encodeURIComponent(w.id)}"><span class="grow"><b>${esc(w.word)}</b><br><span class="muted small one">${esc(w.context || (w.senses[0] && w.senses[0].meaningVi) || '')}</span></span></a>`).join('') : '<p class="muted small">Chưa có.</p>'}</div>
+        <div class="list">${words.length ? words.map((w) => `<a class="li" href="#/word/${encodeURIComponent(w.id)}?from=${encodeURIComponent(c.id)}"><span class="grow"><b>${esc(w.word)}</b><br><span class="muted small one">${esc(w.context || (w.senses[0] && w.senses[0].meaningVi) || '')}</span></span></a>`).join('') : '<p class="muted small">Chưa có.</p>'}</div>
       </div>
       ${c.status === 'done' ? `<div class="card"><b>✓ Đã hoàn thành ${c.doneAt ? fmtDay(c.doneAt.slice(0, 10)) : ''}</b>${c.summary ? `<p class="small pre">${esc(c.summary)}</p>` : ''}
         <button class="link small" data-undone>Chuyển lại To do</button></div>`

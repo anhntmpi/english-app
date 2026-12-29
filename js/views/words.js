@@ -145,10 +145,15 @@ export function list(ctx) {
 
 /* ---------- Detail ---------- */
 
+// Mở từ trong một bài (Input) thì link có ?from=<contentId>, để nút quay lại về đúng bài đó.
+const fromQs = (ctx) => (ctx.q.from && contentById(ctx.q.from) ? `?from=${encodeURIComponent(ctx.q.from)}` : '');
+const backOf = (ctx) => (fromQs(ctx) ? `#/content/${encodeURIComponent(ctx.q.from)}` : '#/words');
+
 export function detail(ctx) {
   const w = S.words.get(ctx.id);
-  if (!w) return `${header('Không tìm thấy', '#/words')}${empty('Từ này không còn tồn tại.')}`;
+  if (!w) return `${header('Không tìm thấy', backOf(ctx))}${empty('Từ này không còn tồn tại.')}`;
   const c = S.cards.get(w.id);
+  const fq = fromQs(ctx);
   const revs = reviewsOf(w.id);
   const remembered = revs.filter((r) => r.grade > 1).length;
   const forgot = revs.length - remembered;
@@ -165,8 +170,8 @@ export function detail(ctx) {
 
   return {
     html: `
-      ${header(w.word, '#/words')}
-      ${w.incomplete || !hasMeaning(w) ? `<a class="banner warn" href="#/word-edit/${encodeURIComponent(w.id)}">✏️ <span>Từ lưu nhanh: bổ sung nghĩa, ví dụ để học tốt hơn.</span></a>` : ''}
+      ${header(w.word, backOf(ctx))}
+      ${w.incomplete || !hasMeaning(w) ? `<a class="banner warn" href="#/word-edit/${encodeURIComponent(w.id)}${fq}">✏️ <span>Từ lưu nhanh: bổ sung nghĩa, ví dụ để học tốt hơn.</span></a>` : ''}
       <div class="card">
         ${wordFront(w)}
         <hr>
@@ -181,7 +186,7 @@ export function detail(ctx) {
       <div class="card"><b>Tiến độ</b>${srs}</div>
       <div class="row gap">
         <button class="btn grow" data-mine>${w.mine ? '− Bỏ khỏi My Words' : '＋ Add to My Words'}</button>
-        <a class="btn grow" href="#/word-edit/${encodeURIComponent(w.id)}">✏️ Sửa</a>
+        <a class="btn grow" href="#/word-edit/${encodeURIComponent(w.id)}${fq}">✏️ Sửa</a>
       </div>
       <button class="btn danger block mt" data-del>Xoá từ</button>`,
     mount(el) {
@@ -195,7 +200,7 @@ export function detail(ctx) {
         if (!(await confirmBox(`Xoá "${w.word}"?`, 'Xoá luôn tiến độ và lịch sử ôn của từ này. Không hoàn tác được.', 'Xoá', true))) return;
         await deleteWord(w.id);
         toast('Đã xoá');
-        ctx.go('#/words');
+        ctx.go(backOf(ctx));
       });
     },
   };
@@ -229,7 +234,8 @@ export function edit(ctx) {
   if (ctx.id && !orig) return `${header('Không tìm thấy', '#/words')}${empty('Từ này không còn tồn tại.')}`;
   const w = orig || makeWord(cleanWordContent({ word: '', senses: [] }));
   const senses = w.senses.length ? w.senses.map((s) => ({ ...s, examples: s.examples.length ? s.examples : [{ en: '', vi: '' }] })) : [blankSense()];
-  const back = orig ? `#/word/${encodeURIComponent(orig.id)}` : '#/words';
+  const fq = fromQs(ctx);
+  const back = orig ? `#/word/${encodeURIComponent(orig.id)}${fq}` : '#/words';
 
   return {
     html: `
@@ -316,7 +322,7 @@ export function edit(ctx) {
           mine: f.elements.mine.checked, incomplete: !hasMeaning(content),
         });
         toast('Đã lưu');
-        ctx.go(`#/word/${encodeURIComponent(saved.id)}`);
+        ctx.go(`#/word/${encodeURIComponent(saved.id)}${fq}`);
       });
     },
   };

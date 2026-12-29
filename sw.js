@@ -1,6 +1,6 @@
 ﻿// Service worker: cache toàn bộ file của app để chạy offline.
 // Khi sửa bất kỳ file nào, tăng VERSION để iPhone tải bản mới.
-const VERSION = 'v1.1.0';
+const VERSION = 'v1.1.2';
 const CACHE = `english-app-${VERSION}`;
 const FILES = [
   './', './index.html', './manifest.webmanifest', './css/app.css',
@@ -13,7 +13,10 @@ const FILES = [
 ];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
+  // cache: 'reload' bỏ qua HTTP cache của host (GitHub Pages giữ file ~10 phút), tránh cache nhầm bản cũ.
+  e.waitUntil(caches.open(CACHE)
+    .then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' }))))
+    .then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (e) => {
