@@ -1,11 +1,11 @@
 ﻿// Service worker: cache toàn bộ file của app để chạy offline.
 // Khi sửa bất kỳ file nào, tăng VERSION để iPhone tải bản mới.
-const VERSION = 'v1.0.2';
+const VERSION = 'v1.1.0';
 const CACHE = `english-app-${VERSION}`;
 const FILES = [
   './', './index.html', './manifest.webmanifest', './css/app.css',
   './js/app.js', './js/util.js', './js/db.js', './js/srs.js', './js/store.js', './js/ui.js',
-  './js/capture.js', './js/topics.js', './js/data-io.js',
+  './js/capture.js', './js/topics.js', './js/data-io.js', './js/vocab-prompt.js',
   './js/views/today.js', './js/views/words.js', './js/views/study.js', './js/views/input.js',
   './js/views/speak.js', './js/views/progress.js',
   './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png',

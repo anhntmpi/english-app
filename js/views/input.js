@@ -1,9 +1,12 @@
 // Input: Library (To do / Done), Content Detail, Content Editor.
 import { S, saveContent, deleteContent, contentById, wordsFromContent, addLog, CONTENT_TYPES, CONTENT_TOPICS } from '../store.js';
 import { esc, uid, nowISO, fmtDay, isHttpUrl, hostOf } from '../util.js';
-import { header, empty, toast, confirmBox, sheet, opts } from '../ui.js';
+import { header, empty, toast, confirmBox, sheet, opts, copyText } from '../ui.js';
 import { quickCapture } from '../capture.js';
+import { buildVocabPrompt } from '../vocab-prompt.js';
+import { CHATGPT_URL } from '../topics.js';
 
+const MAX_TRANSCRIPT = 12000; // ~2000 từ, đủ nhỏ để ChatGPT xử lý ổn định
 const ICON = { article: '📰', video: '▶️', podcast: '🎧' };
 
 export function library(ctx) {
@@ -52,6 +55,7 @@ export function detail(ctx) {
         ${c.note ? `<p class="small pre">${esc(c.note)}</p>` : ''}
         ${isHttpUrl(c.url) ? `<a class="btn primary block mt" href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">Mở ${c.type === 'video' ? 'video' : c.type === 'podcast' ? 'podcast' : 'bài viết'} ↗</a>` : ''}
         <button class="btn block mt" data-capture>＋ Lưu từ mới từ bài này</button>
+        <button class="btn block mt" data-ai>🤖 Lấy từ từ transcript (ChatGPT)</button>
       </div>
       <div class="card">
         <b>Từ đã lưu từ bài này (${words.length})</b>
@@ -66,6 +70,7 @@ export function detail(ctx) {
       </div>`,
     mount(el) {
       el.querySelector('[data-capture]').addEventListener('click', () => quickCapture({ source, onSaved: () => ctx.refresh() }));
+      el.querySelector('[data-ai]').addEventListener('click', () => vocabFromTranscript(c, ctx));
       const d = el.querySelector('[data-done]');
       if (d) d.addEventListener('click', () => markDone(c, ctx));
       const u = el.querySelector('[data-undone]');
@@ -81,6 +86,51 @@ export function detail(ctx) {
       });
     },
   };
+}
+
+// Dán transcript → Copy Prompt → dán vào ChatGPT → dán JSON trả về → xem trước ở màn Import.
+function vocabFromTranscript(c, ctx) {
+  return sheet(`
+    <h3>Lấy từ từ transcript</h3>
+    <p class="small muted">1) Dán transcript, copy prompt, gửi cho ChatGPT. 2) Dán JSON ChatGPT trả về vào ô bên dưới.</p>
+    <label class="form">Transcript
+      <textarea data-tr rows="5" maxlength="${MAX_TRANSCRIPT}" placeholder="Dán transcript hoặc nội dung bài đọc..."></textarea>
+      <span class="small muted" data-count>0 / ${MAX_TRANSCRIPT} ký tự (~${Math.round(MAX_TRANSCRIPT / 6)} từ). Dài hơn sẽ bị cắt, hãy dán từng đoạn.</span></label>
+    <div class="row gap mt">
+      <label class="grow small">Số từ<select data-n>${opts(['8', '12', '15', '20'], '12')}</select></label>
+    </div>
+    <div class="row gap mt">
+      <button type="button" class="btn grow" data-copy>📋 Copy Prompt</button>
+      <a class="btn grow" href="${CHATGPT_URL}" target="_blank" rel="noopener noreferrer">Mở ChatGPT ↗</a>
+    </div>
+    <label class="form mt">Kết quả JSON từ ChatGPT
+      <textarea data-json rows="5" placeholder='{ "fileType": "vocab-list", ... }' autocapitalize="none" spellcheck="false"></textarea></label>
+    <p class="error small" data-err hidden></p>
+    <div class="row gap mt"><button type="button" class="btn grow" data-close>Huỷ</button><button type="button" class="btn primary grow" data-go>Xem trước</button></div>`,
+  (root, close) => {
+    const tr = root.querySelector('[data-tr]');
+    const err = root.querySelector('[data-err]');
+    const count = root.querySelector('[data-count]');
+    tr.addEventListener('input', () => {
+      count.textContent = `${tr.value.length} / ${MAX_TRANSCRIPT} ký tự (~${Math.round(MAX_TRANSCRIPT / 6)} từ). Dài hơn sẽ bị cắt, hãy dán từng đoạn.`;
+      if (tr.value.length >= MAX_TRANSCRIPT) toast('Đã đủ giới hạn, phần dài hơn bị cắt.');
+    });
+    root.querySelector('[data-copy]').addEventListener('click', async () => {
+      const text = tr.value.trim();
+      if (text.length < 50) { err.textContent = 'Hãy dán transcript trước (ít nhất vài câu).'; err.hidden = false; return; }
+      err.hidden = true;
+      const n = parseInt(root.querySelector('[data-n]').value, 10) || 12;
+      toast((await copyText(buildVocabPrompt(text, { count: n, title: c.title }))) ? 'Đã copy prompt. Dán vào ChatGPT.' : 'Không copy được');
+    });
+    root.querySelector('[data-go]').addEventListener('click', () => {
+      // Bỏ code fence nếu ChatGPT vẫn bọc JSON trong ```.
+      const raw = root.querySelector('[data-json]').value.trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '');
+      if (!raw) { err.textContent = 'Chưa có JSON để xem trước.'; err.hidden = false; return; }
+      sessionStorage.setItem('pendingVocab', raw);
+      close(true);
+      ctx.go(`#/import?src=${encodeURIComponent(c.id)}`);
+    });
+  });
 }
 
 function markDone(c, ctx) {

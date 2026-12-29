@@ -350,6 +350,8 @@ const SAMPLE = `{
 export function importView(ctx) {
   let analysis = null;
   let fileName = '';
+  const srcContent = ctx.q.src ? contentById(ctx.q.src) : null;
+  const source = srcContent ? { id: srcContent.id, title: srcContent.title, url: srcContent.url } : null;
 
   return {
     html: `${header('Import từ vựng', '#/words')}<div data-body></div>`,
@@ -452,7 +454,7 @@ export function importView(ctx) {
         body.querySelector('[data-cancel]').addEventListener('click', () => start());
         body.querySelector('[data-go]').addEventListener('click', async (e) => {
           e.target.disabled = true;
-          const r = await commitVocab(a, { addToMine: body.querySelector('[data-mine]').checked });
+          const r = await commitVocab(a, { addToMine: body.querySelector('[data-mine]').checked, source });
           body.innerHTML = `<div class="card center">
             <div class="big">✓</div>
             <p>Đã thêm <b>${r.added}</b> · cập nhật <b>${r.updated}</b> · bỏ qua <b>${r.skipped}</b>${r.errors ? ` · lỗi <b>${r.errors}</b>` : ''}</p>
@@ -462,7 +464,14 @@ export function importView(ctx) {
         });
       };
 
-      start();
+      // JSON dán từ trang chi tiết nguồn (Input → Lấy từ từ transcript).
+      const pending = sessionStorage.getItem('pendingVocab');
+      if (pending) {
+        sessionStorage.removeItem('pendingVocab');
+        load(source ? source.title : 'JSON từ ChatGPT', pending);
+      } else {
+        start();
+      }
     },
   };
 }

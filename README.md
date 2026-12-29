@@ -11,7 +11,7 @@ Toàn bộ tính năng Must-have ở mục 6 của `product-plan.md`:
 |---|---|
 | **Today** | Checklist 3 bước (Review → Input → Speak), chuỗi ngày học, thời gian hôm nay, banner nhắc ghi âm 30 ngày và backup 7 ngày |
 | **Words** | Review / My Words / All Words, tìm kiếm; Flashcard Active Recall + SRS (SM-2, 4 nút); 10 từ mới mỗi ngày; thêm / sửa / xoá từ (nhiều nghĩa, nhiều ví dụ); Lưu nhanh; Import JSON có xem trước, Skip / Update từ trùng |
-| **Input** | Thư viện bài đọc, video, podcast (To do / Done); mở nội dung; lưu từ kèm nguồn; Mark as Done với số phút và ghi chú ý chính |
+| **Input** | Học qua đọc và nghe: thư viện article (reading), video và podcast (listening) với To do / Done. Mở nguồn, vừa đọc/nghe vừa **lưu từ mới kèm nguồn** (từ vào Words để ôn SRS). Xong thì Mark as Done: ghi số phút và ý chính (1–2 câu tiếng Anh), tính vào thời gian học và bước Input trong Today. Xem [cách dùng Input](#cách-dùng-input) |
 | **Speak** | 30 chủ đề B1–B2; Copy Prompt; mở ChatGPT; ghi nhận buổi nói kèm feedback; ghi âm 1 phút với câu hỏi cố định, nghe lại và so sánh 2 bản |
 | **Progress** | Số liệu từ vựng, Reading, Speaking, thời gian; lịch sử hoạt động; Export / Restore backup; Export My Words; số từ mới mỗi ngày |
 
@@ -20,6 +20,30 @@ Quy ước số liệu:
 - **Đã nhớ:** khoảng ôn từ 21 ngày trở lên.
 - **Cần ôn:** ngày ôn ≤ hôm nay.
 - Chỉ từ trong **My Words** được đưa vào học. All Words là kho tham khảo. Từ lưu nhanh chưa có nghĩa thì phải bổ sung nghĩa trước khi học.
+
+## Cách dùng Input
+
+Input là nơi bạn chọn nguồn để đọc hoặc nghe, và biến nguồn đó thành từ vựng để ôn.
+
+Ví dụ với video TED "Inside the mind of a master procrastinator" (~14 phút, B2):
+
+1. **Thêm:** Input → **＋ Thêm bài đọc / video / podcast**. Dán URL, nhập tiêu đề, chọn loại Video, Topic, Level B2, thời lượng 14 → Lưu. Nội dung nằm ở tab **To do**.
+2. **Học:** bấm vào nội dung → **Mở video ↗** và xem. Gặp từ hay thì quay lại app, bấm **＋ Lưu từ mới từ bài này**, nhập từ và câu ngữ cảnh. Nên lưu 5–15 từ. Hơn 20 từ nghĩa là nguồn quá khó.
+3. **Hoàn thành:** bấm **✓ Mark as Done**, nhập số phút thực tế và ý chính (không bắt buộc). Nội dung chuyển sang tab **Done**.
+
+Kết quả: các từ đã lưu xuất hiện trong Words và được ôn bằng flashcard SRS. Số phút được cộng vào thời gian học hôm nay và bước Input trong Today được tính là xong.
+
+### Lấy từ từ transcript bằng ChatGPT (v1.1)
+
+Thay vì tự nhặt từ, bạn nhờ ChatGPT lọc:
+
+1. Mở nội dung → **🤖 Lấy từ từ transcript (ChatGPT)**.
+2. Dán transcript (TED, 6 Minute English, phụ đề YouTube...), chọn số từ, bấm **Copy Prompt**.
+3. Bấm **Mở ChatGPT**, dán prompt. ChatGPT trả về một JSON danh sách từ B2–C1 kèm nghĩa, ví dụ và câu ngữ cảnh.
+4. Copy JSON, dán vào ô "Kết quả JSON" → **Xem trước**. App chuyển sang màn Import để bạn kiểm tra rồi xác nhận.
+5. Các từ mới được gắn nguồn là nội dung này và có sẵn câu ngữ cảnh.
+
+Article và podcast dùng cách tương tự. Nút mở nội dung tương ứng là "Mở bài viết" hoặc "Mở podcast".
 
 ## Chạy trên máy tính
 

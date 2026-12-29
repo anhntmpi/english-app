@@ -48,16 +48,23 @@ export function analyzeVocab(data) {
     if (seen.has(key)) { errors.push({ row, word: w.word, reason: `Lặp lại trong file (dòng ${seen.get(key)})` }); return; }
     seen.set(key, row);
     const existing = findByKey(key);
+    const context = String(raw.context ?? '').trim().slice(0, 2000);
     if (existing) dups.push({ row, content: w, existing, action: 'skip' });
-    else fresh.push({ row, content: w });
+    else fresh.push({ row, content: w, context });
   });
   return { ok: true, total: list.length, fresh, dups, errors };
 }
 
 // Ghi kết quả đã xác nhận. Update chỉ thay nội dung, giữ tiến độ SRS, ngữ cảnh và nguồn.
-export async function commitVocab(analysis, { addToMine }) {
+// source (tuỳ chọn): { id, title, url } gắn nguồn bài đọc/video cho các từ mới.
+export async function commitVocab(analysis, { addToMine, source }) {
   const out = [];
-  analysis.fresh.forEach(({ content }) => out.push(makeWord(content, { mine: !!addToMine, origin: 'import' })));
+  analysis.fresh.forEach(({ content, context }) => {
+    const extra = { mine: !!addToMine, origin: 'import' };
+    if (context) extra.context = context;
+    if (source) Object.assign(extra, { sourceId: source.id, sourceTitle: source.title || '', sourceUrl: source.url || '' });
+    out.push(makeWord(content, extra));
+  });
   let updated = 0;
   let skipped = 0;
   analysis.dups.forEach((d) => {

@@ -1,5 +1,11 @@
 # Lịch sử phiên bản – English App
 
+## v1.1.0 (2026-12-29)
+
+- Input: nút "Lấy từ từ transcript (ChatGPT)". Dán transcript, copy prompt, dán JSON trả về, xem trước ở màn Import. Từ mới gắn nguồn và có câu ngữ cảnh. Ô transcript giới hạn 12.000 ký tự (~2000 từ).
+- Import vocab-list nhận thêm trường `context`.
+- File mới `js/vocab-prompt.js`.
+
 ## v1.0 (2026-12-28)
 
 Bản đầu tiên, gồm toàn bộ Must-have trong `product-plan.md` mục 6.
