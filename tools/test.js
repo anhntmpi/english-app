@@ -187,6 +187,12 @@ async function run() {
   ok('editor: saved', ser && ser.mine && ser.senses.length === 2 && ser.tags.join() === 'b2,nice' && ser.senses[0].examples.length === 1 && ser.senses[1].examples.length === 0, ser && JSON.stringify(ser.senses));
   await waitFor(() => location.hash.startsWith('#/word/'));
   ok('detail page after save', text().includes('serendipity') && text().includes('sự tình cờ may mắn') && text().includes('Chưa học'));
+  await click('[data-activate]');
+  const af = await waitFor(() => $('.sheet [data-activation-form]'));
+  af.elements.context.value = 'I used serendipity when I met an old friend by chance.';
+  await submit(af);
+  ok('active vocabulary: explicit use saved', S.words.get(ser.id).activationCount === 1 && S.words.get(ser.id).activationHistory[0].context.includes('serendipity'));
+  await waitFor(() => text().includes('1 lần dùng'));
 
   /* ---------- Quick Capture ---------- */
   await nav('#/words', '[data-capture]');
@@ -295,8 +301,13 @@ async function run() {
   const df = await waitFor(() => $('.sheet [data-f]'));
   df.elements.minutes.value = '20';
   df.elements.summary.value = 'Habits form through repetition; the author is optimistic.';
+  df.elements.questions.value = 'Do you agree with the author?\nHow can people change a habit?';
+  df.elements.challenge.value = 'Are habits always within our control?';
   await submit(df);
-  ok('mark done: status + log', S.contents[0].status === 'done' && store.logsOf('input').length === 1 && store.logsOf('input')[0].seconds === 1200);
+  ok('mark done: status + log + discussion fields', S.contents[0].status === 'done' && store.logsOf('input').length === 1 && store.logsOf('input')[0].seconds === 1200 && S.contents[0].discussionQuestions.length === 2 && S.contents[0].challengeQuestion.includes('control'));
+  await nav('#/content/' + encodeURIComponent(cont.id), '[data-discuss]');
+  ok('input-to-speaking bridge available', !!$('[data-discuss]'));
+  await click('[data-discuss]');
   await nav('#/input?s=done', '.list');
   ok('library done tab', text().includes('Done (1)') && text().includes('How habits form'));
   await nav('#/today', '.steps');
@@ -308,23 +319,13 @@ async function run() {
   ok('topic ids unique', new Set(topics.TOPICS.map((t) => t.id)).size === 30);
   const t0 = topics.TOPICS[0];
   const p = topics.buildPrompt(t0);
-  ok('prompt content', p.includes(t0.title) && p.includes('one question at a time') && p.includes('Do NOT correct') && p.includes('END') && p.includes('B2'));
+  ok('preparation prompt content', p.includes(t0.title) && p.includes('3 useful angles') && p.includes('Do not write a full model answer') && p.includes('B1–B2') && !p.includes('END'));
   await nav('#/topic/' + t0.id, '[data-copy]');
   ok('topic page: chatgpt link', !!$('a[href="https://chatgpt.com/"][target=_blank]'));
   await click('[data-copy]');
-  await click('[data-log]');
-  const lf = await waitFor(() => $('.sheet [data-f]'));
-  lf.elements.minutes.value = '12';
-  lf.elements.note.value = 'Mistake: I am agree -> I agree';
-  await submit(lf);
-  await waitFor(() => $('.sheet [data-ok]'));
-  ok('log session: asks to save expression', $('.sheet').textContent.includes('Lưu cách diễn đạt'));
-  await click('.sheet [data-close]');
-  ok('speak logged', store.logsOf('speak').length === 1 && store.logsOf('speak')[0].refId === t0.id && store.logsOf('speak')[0].seconds === 720);
-  await waitFor(() => text().includes('Lịch sử (1)'));
-  ok('topic history shows', text().includes('Lịch sử (1)') && text().includes('I am agree'));
+  ok('topic preparation has expression capture', !!$('[data-save-expression]'));
   await nav('#/speak', '.list');
-  ok('speak list: topic tag', $(`a[href="#/topic/${t0.id}"] .tag`) !== null);
+  ok('speak list: preparation library', text().includes('Topic preparation library') && !text().includes('buổi đã nói'));
 
   /* ---------- Recording (không có micro trong headless: thêm bản ghi trực tiếp) ---------- */
   ok('record due: none yet', store.daysToNextRecording() === null);
@@ -351,12 +352,12 @@ async function run() {
   const pt = text();
   ok('progress: vocab stats', pt.includes('đã học') && pt.includes('đã nhớ') && pt.includes('Tổng ' + S.reviews.length + ' lượt ôn'));
   ok('progress: reading', pt.includes('1 nội dung') && pt.includes('Psychology · 1'));
-  ok('progress: speaking', /Số buổi\s*1/.test(pt) && pt.includes('1/30'));
-  ok('progress: time', pt.includes('Tổng') && store.studySeconds() >= 1200 + 720, store.studySeconds() + ' ' + JSON.stringify(S.log.map((l) => [l.type, l.day, l.seconds])));
+  ok('progress: speaking support', pt.includes('Từ / expressions đã Activated') && pt.includes('Nội dung có discussion brief') && pt.includes('Bản ghi baseline'));
+  ok('progress: time', pt.includes('Tổng') && store.studySeconds() >= 1200 + 60 + 58, store.studySeconds() + ' ' + JSON.stringify(S.log.map((l) => [l.type, l.day, l.seconds])));
   await nav('#/history', '.list');
-  ok('history grouped', $$('#view h2').length >= 2 && text().includes('Input') && text().includes('Speak'));
+  ok('history grouped', $$('#view h2').length >= 2 && text().includes('Input') && text().includes('Ghi âm'));
   await nav('#/history?t=speak', '.list');
-  ok('history filter', !text().includes('📖 Input'));
+  ok('legacy speaking history filter empty', !text().includes('📖 Input') && !text().includes('Mistake:'));
 
   /* ---------- Settings ---------- */
   await nav('#/data', '[data-newper]');
@@ -377,7 +378,7 @@ async function run() {
     ok('restore: rejects junk', !io.analyzeBackup({ fileType: 'app-backup' }).ok && !io.analyzeBackup({ fileType: 'app-backup', data: { words: [{}] } }).ok);
     ok('restore: rejects newer version', !io.analyzeBackup({ ...bA, version: 2 }).ok);
     const an = io.analyzeBackup(bA);
-    ok('restore preview counts', an.ok && an.counts.words === snap.words && an.counts.speak === 1 && an.counts.recordings === 2);
+    ok('restore preview counts', an.ok && an.counts.words === snap.words && an.counts.speak === 0 && an.counts.recordings === 2);
 
     // Đổi dữ liệu rồi restore → về đúng như cũ
     await store.saveWord(store.makeWord(store.cleanWordContent({ word: 'tmpword', senses: [{ meaningVi: 'x' }] })));

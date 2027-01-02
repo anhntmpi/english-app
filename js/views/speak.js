@@ -1,46 +1,32 @@
-// Speak: Topic List, Topic Detail (Copy Prompt, Open ChatGPT, Log Session), Monthly Recording.
-import { S, addLog, logsOf, addRecording, deleteRecording, recordingsSorted, daysToNextRecording, RECORD_EVERY_DAYS } from '../store.js';
+// Speaking Preparation: prepare topics and input-based discussion briefs. Daily sessions belong to App 1.
+import { S, addRecording, deleteRecording, recordingsSorted, daysToNextRecording, RECORD_EVERY_DAYS } from '../store.js';
 import { TOPICS, CATEGORIES, topicById, buildPrompt, BASELINE_QUESTION, CHATGPT_URL } from '../topics.js';
 import { esc, fmtDay } from '../util.js';
-import { header, empty, toast, copyText, sheet, confirmBox } from '../ui.js';
+import { header, empty, toast, copyText, confirmBox } from '../ui.js';
 import { quickCapture } from '../capture.js';
 
 const RECORD_SECONDS = 60;
 
-function topicStats() {
-  const m = new Map();
-  logsOf('speak').forEach((l) => {
-    const s = m.get(l.refId) || { n: 0, last: '' };
-    s.n += 1;
-    if (l.day > s.last) s.last = l.day;
-    m.set(l.refId, s);
-  });
-  return m;
-}
-
 export function topics() {
-  const st = topicStats();
-  const sessions = logsOf('speak').length;
   const rec = daysToNextRecording();
   const recLine = rec === null ? 'Chưa có bản ghi baseline' : rec <= 0 ? 'Đến lúc ghi âm lại' : `Ghi âm lại sau ${rec} ngày`;
+  const completed = S.contents.filter((c) => c.status === 'done');
+  const withBrief = completed.filter((c) => c.summary || (c.discussionQuestions || []).length || c.challengeQuestion);
   return `
-    ${header('Speak')}
-    <div class="card stats3">
-      <div><b>${sessions}</b><span>buổi đã nói</span></div>
-      <div><b>${st.size}</b><span>/${TOPICS.length} chủ đề</span></div>
-      <div><b>${S.recordings.length}</b><span>bản ghi âm</span></div>
+    ${header('Speaking Preparation')}
+    <div class="card">
+      <b>Vai trò của mục này</b>
+      <p class="small muted">Chuẩn bị ý tưởng, câu hỏi và expressions trước khi luyện nói. Các buổi luyện nói hằng ngày, Weekly Topic và Error Bank được quản lý trong App 1 — Sói Practice.</p>
     </div>
-    <a class="banner ${rec === null || rec <= 0 ? '' : 'info'}" href="#/record">🎙 <span><b>Ghi âm 1 phút</b><br>${recLine}</span></a>
+    <a class="banner ${rec === null || rec <= 0 ? '' : 'info'}" href="#/record">🎙 <span><b>Ghi âm baseline 1 phút</b><br>${recLine}</span></a>
+    <h2>Discuss what you have read</h2>
+    ${withBrief.length ? `<div class="list">${withBrief.map((c) => `<a class="li" href="#/content/${encodeURIComponent(c.id)}"><span class="grow"><b>${esc(c.title)}</b><br><span class="muted small">${esc(c.topic || 'General')} · ${(c.discussionQuestions || []).length} câu hỏi</span></span><span class="tag ok">Ready</span></a>`).join('')}</div>` : `<div class="card"><p class="small muted">Hoàn thành một bài trong Input, ghi lại ý chính và câu hỏi thảo luận để tạo Discussion Brief tại đây.</p><a class="btn block" href="#/input">Mở Input</a></div>`}
+    <h2>Topic preparation library</h2>
+    <p class="small muted">Chọn chủ đề để chuẩn bị ý tưởng và expressions. Đây không phải một buổi luyện nói hoặc session log.</p>
     ${CATEGORIES.map((cat) => `
       <h2>${esc(cat)}</h2>
-      <div class="list">
-        ${TOPICS.filter((t) => t.category === cat).map((t) => {
-          const s = st.get(t.id);
-          return `<a class="li" href="#/topic/${t.id}">
-            <span class="grow"><b>${esc(t.title)}</b><br><span class="muted small">${esc(t.focus)}</span></span>
-            ${s ? `<span class="tag ok">${s.n}× · ${fmtDay(s.last).slice(0, 5)}</span>` : ''}
-          </a>`;
-        }).join('')}
+      <div class="list">${TOPICS.filter((t) => t.category === cat).map((t) => `
+        <a class="li" href="#/topic/${t.id}"><span class="grow"><b>${esc(t.title)}</b><br><span class="muted small">${esc(t.focus)}</span></span><span class="muted">›</span></a>`).join('')}
       </div>`).join('')}`;
 }
 
@@ -48,64 +34,25 @@ export function topic(ctx) {
   const t = topicById(ctx.id);
   if (!t) return `${header('Không tìm thấy', '#/speak')}${empty('Chủ đề không tồn tại.')}`;
   const prompt = buildPrompt(t);
-  const logs = logsOf('speak').filter((l) => l.refId === t.id).sort((a, b) => (a.at < b.at ? 1 : -1));
-
   return {
     html: `
-      ${header('Speaking', '#/speak')}
-      <div class="card">
-        <div class="muted small">${esc(t.category)}</div>
-        <h3>${esc(t.title)}</h3>
-        <p class="small"><b>Focus:</b> ${esc(t.focus)}</p>
-      </div>
-      <div class="card">
-        <b>1. Copy prompt</b>
+      ${header('Topic preparation', '#/speak')}
+      <div class="card"><div class="muted small">${esc(t.category)}</div><h3>${esc(t.title)}</h3><p class="small"><b>Focus:</b> ${esc(t.focus)}</p></div>
+      <div class="card"><b>Preparation brief</b><p class="small muted">Prompt này giúp bạn phát triển ý tưởng và chọn expressions. Nó không chạy một buổi speaking session đầy đủ.</p>
         <details><summary class="small">Xem prompt</summary><pre class="code">${esc(prompt)}</pre></details>
-        <button class="btn primary block mt" data-copy>📋 Copy Prompt</button>
+        <button class="btn primary block mt" data-copy>📋 Copy preparation prompt</button>
+        <button class="btn block mt" data-save-expression>＋ Save an expression to My Words</button>
       </div>
-      <div class="card">
-        <b>2. Mở ChatGPT, dán prompt</b>
-        <p class="small muted">Dùng Voice mode để nói. Nói "END" khi muốn kết thúc, ChatGPT sẽ gửi feedback.</p>
+      <div class="card"><b>Next step</b><p class="small muted">Sau khi chuẩn bị, đưa topic và expressions phù hợp vào Weekly Topic của App 1 để luyện Situation / Speak / Opinion & Discussion.</p>
         <a class="btn block" href="${CHATGPT_URL}" target="_blank" rel="noopener noreferrer">Mở ChatGPT ↗</a>
-      </div>
-      <div class="card">
-        <b>3. Quay lại, ghi nhận buổi nói</b>
-        <button class="btn ok block mt" data-log>✓ Mark as practiced</button>
-      </div>
-      ${logs.length ? `<div class="card"><b>Lịch sử (${logs.length})</b>${logs.map((l) => `
-        <div class="hist"><div class="row between small"><b>${fmtDay(l.day)}</b><span class="muted">${Math.round(l.seconds / 60)} phút</span></div>
-        ${l.note ? `<div class="small pre">${esc(l.note)}</div>` : ''}</div>`).join('')}</div>` : ''}`,
+      </div>`,
     mount(el) {
       el.querySelector('[data-copy]').addEventListener('click', async () => {
-        toast((await copyText(prompt)) ? 'Đã copy prompt. Mở ChatGPT và dán vào.' : 'Không copy được, hãy mở "Xem prompt" và copy tay.');
+        toast((await copyText(prompt)) ? 'Đã copy preparation prompt.' : 'Không copy được, hãy mở phần Xem prompt và copy thủ công.');
       });
-      el.querySelector('[data-log]').addEventListener('click', () => logSession(t, ctx));
+      el.querySelector('[data-save-expression]').addEventListener('click', () => quickCapture({ type: 'expression', source: null }));
     },
   };
-}
-
-function logSession(t, ctx) {
-  return sheet(`
-    <h3>Ghi nhận buổi nói</h3>
-    <form class="form" data-f>
-      <label>Thời gian (phút)<input name="minutes" type="number" inputmode="numeric" min="1" max="300" value="10" required></label>
-      <label>Ghi chú feedback (dán phần quan trọng từ ChatGPT)<textarea name="note" rows="6" placeholder="Lỗi chính, cách nói tự nhiên hơn, việc cần tập trung lần sau..."></textarea></label>
-      <div class="row gap mt"><button type="button" class="btn grow" data-close>Huỷ</button><button class="btn primary grow">Lưu</button></div>
-    </form>`, (root, close) => {
-    root.querySelector('[data-f]').addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const f = e.target;
-      const minutes = Math.max(1, Math.min(300, parseInt(f.elements.minutes.value, 10) || 1));
-      await addLog({ type: 'speak', seconds: minutes * 60, refId: t.id, title: t.title, note: f.elements.note.value.trim().slice(0, 5000) });
-      close(true);
-      toast('Đã ghi nhận buổi nói 👏');
-      ctx.refresh();
-      // Gợi ý lưu cách diễn đạt hay từ feedback.
-      if (await confirmBox('Lưu cách diễn đạt mới?', 'Có cụm từ hay trong feedback muốn đưa vào My Words không?', 'Lưu cụm từ')) {
-        quickCapture({ type: 'expression', source: null });
-      }
-    });
-  });
 }
 
 /* ---------- Monthly 1-minute recording ---------- */

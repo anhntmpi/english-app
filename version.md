@@ -1,4 +1,14 @@
-# Lịch sử phiên bản – English App
+# Lịch sử phiên bản – English Learning Hub
+
+## v1.2.0 (2027-01-02)
+
+- Định vị lại Speak thành Speaking Preparation; App 2 không còn tạo daily speaking session log hoặc topic practice status trùng App 1.
+- Input-to-Speaking Bridge: khi Mark as Done, lưu main idea / author viewpoint, tối đa 6 discussion questions và 1 challenge question; tạo preparation prompt từ nội dung, câu hỏi và expressions đã lưu.
+- Active Vocabulary Tracking: người học tự xác nhận đã sử dụng expression và lưu câu thực tế; lưu số lượt, ngày gần nhất và tối đa 20 câu ví dụ.
+- Progress chuyển sang theo dõi expressions Activated, lượt tự sử dụng, Discussion Briefs và baseline recordings.
+- Mặc định 5 từ mới/ngày cho cài đặt mới; khuyến nghị 3–5 từ/ngày. Cài đặt hiện có được giữ nguyên.
+- Giữ nguyên Monthly Baseline Recording, Playback & Compare, IndexedDB và backup/restore.
+
 
 ## v1.1.2 (2026-12-29)
 

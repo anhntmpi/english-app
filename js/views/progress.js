@@ -1,6 +1,5 @@
 // Progress: Overview, Activity History, Settings & Data (Export / Restore).
-import { S, vocabStats, streak, studySeconds, logsOf, daysToNextRecording, setMeta } from '../store.js';
-import { TOPICS } from '../topics.js';
+import { S, vocabStats, streak, studySeconds, logsOf, daysToNextRecording, setMeta, activationStats } from '../store.js';
 import { esc, today, addDays, fmtDay, fmtMinutes } from '../util.js';
 import { header, empty, toast, confirmBox, pickFile } from '../ui.js';
 import { readFileText, parseJson, analyzeBackup, commitRestore, exportBackup, exportMyWords } from '../data-io.js';
@@ -13,12 +12,12 @@ export function overview() {
   const st = streak(day);
   const weekStart = addDays(day, -6);
   const inputs = logsOf('input');
-  const speaks = logsOf('speak');
+  const active = activationStats();
+  const preparedContents = S.contents.filter((c) => c.status === 'done' && ((c.discussionQuestions || []).length || c.challengeQuestion)).length;
   const byTopic = {};
   inputs.forEach((l) => { const k = l.topic || 'Khác'; byTopic[k] = (byTopic[k] || 0) + 1; });
   const capturedFromContent = [...S.words.values()].filter((w) => w.sourceId).length;
   const advanced = [...S.words.values()].filter((w) => w.mine && ['C1', 'C2'].includes(w.level)).length;
-  const topicsDone = new Set(speaks.map((l) => l.refId)).size;
   const rec = daysToNextRecording(day);
 
   const recent = [...S.log].sort((a, b) => (a.at < b.at ? 1 : -1)).slice(0, 5);
@@ -58,13 +57,15 @@ export function overview() {
       ${Object.keys(byTopic).length ? `<div class="chips mt">${Object.entries(byTopic).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<span class="chip">${esc(k)} · ${n}</span>`).join('')}</div>` : ''}
     </div>
     <div class="card">
-      <b>🗣 Speaking</b>
+      <b>🗣 Speaking support</b>
       <div class="kv small mt">
-        <span>Số buổi</span><b>${speaks.length}</b>
-        <span>Chủ đề đã luyện</span><b>${topicsDone}/${TOPICS.length}</b>
-        <span>Bản ghi âm</span><b>${S.recordings.length}</b>
+        <span>Từ / expressions đã Activated</span><b>${active.activated}</b>
+        <span>Tổng lượt tự sử dụng được ghi nhận</span><b>${active.uses}</b>
+        <span>Nội dung có discussion brief</span><b>${preparedContents}</b>
+        <span>Bản ghi baseline</span><b>${S.recordings.length}</b>
         <span>Ghi âm tiếp theo</span><b>${rec === null ? 'chưa có baseline' : rec <= 0 ? 'đến hạn' : `sau ${rec} ngày`}</b>
       </div>
+      <p class="small muted">App 2 theo dõi tài nguyên chuẩn bị nói và expressions đã tự dùng. Lịch sử buổi luyện nói hằng ngày thuộc App 1 — Sói Practice.</p>
     </div>
     <div class="card">
       <div class="row between"><b>Hoạt động gần đây</b><a class="small" href="#/history">Xem tất cả ›</a></div>
@@ -123,6 +124,7 @@ export function data(ctx) {
       </div>
       <div class="card">
         <b>Cài đặt</b>
+        <p class="small muted">Khuyến nghị: 3–5 từ mới mỗi ngày để dành thời gian cho việc tự sử dụng expressions khi nói.</p>
         <label class="mt">Số từ mới mỗi ngày
           <input type="number" inputmode="numeric" min="0" max="100" value="${S.meta.newPerDay}" data-newper>
         </label>

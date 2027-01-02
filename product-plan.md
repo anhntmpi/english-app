@@ -1,4 +1,4 @@
-# Kế hoạch sản phẩm: Ứng dụng học tiếng Anh cá nhân (PWA, local-first)
+# Kế hoạch sản phẩm: English Learning Hub (App 2 — PWA, local-first)
 
 Mục tiêu: Reading B2 → C1, Speaking B1 → B2.
 
@@ -7,20 +7,21 @@ Mục tiêu: Reading B2 → C1, Speaking B1 → B2.
 ## 1. Product Overview
 
 ### Tầm nhìn
-Đây là công cụ cá nhân, chạy trên iPhone dưới dạng PWA, phục vụ một thói quen học **khoảng 30 phút mỗi ngày**. Ứng dụng có ba hoạt động gắn với nhau:
+Đây là English Learning Hub (App 2), chạy trên iPhone dưới dạng PWA. App 2 quản lý Input, Vocabulary và Speaking Preparation; App 1 (Sói Practice) quản lý Weekly Topic, Chunk Bank, Situation, Speak, Retelling, Fluency và Error Bank. Tổng thời gian học của cả hệ Sói giữ ở mức **20–30 phút mỗi ngày**; App 2 không tạo thêm một vòng luyện nói hằng ngày.
 
 | Hoạt động | Vai trò | Thời lượng gợi ý |
 |---|---|---|
-| **Vocabulary Review** (Spaced Repetition) | Giữ lâu những từ gặp khi đọc | ~10 phút |
+| **Vocabulary Review** (Spaced Repetition) | Giữ lâu những từ gặp khi đọc | ~5–8 phút |
 | **Comprehensible Input** | Nguồn từ mới và ngữ cảnh thật, kéo Reading lên C1 | ~10–15 phút |
-| **Speaking Practice** (qua ChatGPT) | Biến vốn từ thụ động thành chủ động, kéo Speaking lên B2 | ~10 phút |
+| **Speaking Preparation** (qua ChatGPT) | Chuẩn bị ý tưởng, câu hỏi và expressions để chuyển sang App 1 luyện nói | Linh hoạt trong tổng thời gian học |
 
 ### Triết lý học tập
 1. **Input trước, từ vựng theo sau.** Từ đáng học nhất là từ người học gặp trong bài đọc hoặc video thật. Kho từ import sẵn chỉ là phần bổ trợ.
 2. **Active Recall thật sự.** Người học phải tự nhớ trước khi xem đáp án, rồi tự đánh giá trung thực.
 3. **Fluency trước accuracy khi nói.** AI không ngắt lời. Feedback chỉ đưa ra sau buổi nói.
 4. **Đều đặn quan trọng hơn cường độ.** Dashboard chỉ trả lời một câu hỏi: "Hôm nay mình cần làm gì?"
-5. **Ứng dụng là cái khung, nội dung nằm ở nơi khác.** Bài đọc lấy từ web, video từ YouTube, hội thoại qua ChatGPT. App chỉ tổ chức, ghi nhận và nhắc nhở.
+5. **Ứng dụng là cái khung, nội dung nằm ở nơi khác.** Bài đọc lấy từ web, video từ YouTube, phần chuẩn bị thảo luận qua ChatGPT. App chỉ tổ chức, ghi nhận và nhắc nhở.
+6. **Không trùng lặp với App 1.** App 2 không sở hữu Chunk Bank, Error Bank, Weekly Topic, daily speaking session hoặc speaking session log. App 1 là nơi đánh giá khả năng nói; App 2 quản lý nguyên liệu đầu vào và vốn từ.
 
 ---
 
@@ -61,7 +62,7 @@ Mức ưu tiên:
 | V1 | **Word Data Model** | Lưu từ đủ sâu cho trình độ B2–C1 | Mỗi từ có headword, IPA, type (word / collocation / phrasal verb / idiom), topic, level, tags. Một từ có **nhiều senses**, mỗi sense có POS riêng, nghĩa tiếng Việt, English definition và nhiều ví dụ (EN + VN). Image và audio không bắt buộc. Từ tự lưu có thêm **context sentence** và **source** (link nội dung gốc) | Must |
 | V2 | **Flashcard Review (Active Recall)** | Ôn từ bằng cách chủ động nhớ lại | Mặt trước: word, IPA, POS và câu ngữ cảnh nếu có. Người học tự nhớ, chạm "Show Answer". Mặt sau: nghĩa VN, definition, ví dụ, audio | Must |
 | V3 | **Spaced Repetition Scheduling** | Lên lịch ôn tối ưu | Thuật toán kiểu SM-2 với 4 nút: Again / Hard / Good / Easy. "Again" đưa thẻ quay lại trong cùng phiên. Các nút còn lại tính ngày ôn tiếp theo | Must |
-| V4 | **Learn New (giới hạn mỗi ngày)** | Thêm từ mới vào lịch ôn mà không quá tải | Mặc định 10 từ/ngày, lấy từ My Words chưa học. Người học xem đầy đủ thông tin một lần rồi từ vào hàng đợi SRS | Must |
+| V4 | **Learn New (giới hạn mỗi ngày)** | Thêm từ mới vào lịch ôn mà không quá tải | Mặc định 5 từ/ngày (khuyến nghị 3–5), lấy từ My Words chưa học. Người học xem đầy đủ thông tin một lần rồi từ vào hàng đợi SRS | Must |
 | V5 | **Word Lists: Review / My Words / All Words** | Tổ chức kho từ đúng yêu cầu | **All Words**: toàn bộ kho, gồm cả từ import. **My Words**: từ tự thêm hoặc được chọn "Add to My Words". Chỉ My Words được đưa vào học. **Review**: từ đến hạn hôm nay. Có tìm kiếm theo từ | Must |
 | V6 | **Add / Edit / Delete Word** | Quản lý từ thủ công | Form đầy đủ các trường, thêm/xoá sense và ví dụ. Xoá từ phải xác nhận. Khi thêm, nếu từ đã tồn tại thì mở từ cũ để bổ sung thay vì tạo bản trùng | Must |
 | V7 | **Quick Capture** | Lưu từ trong vài giây khi đang đọc hoặc xem | Form tối giản: word, nghĩa ngắn (không bắt buộc), câu ngữ cảnh, nội dung nguồn (tự gắn nếu mở từ màn hình Input). Từ được đánh dấu "Incomplete" để bổ sung sau | Must |
@@ -73,6 +74,7 @@ Mức ưu tiên:
 | V13 | **Reverse Card (VN → EN)** | Luyện nhớ chủ động, hỗ trợ Speaking | Bật cho từng từ. Mặt trước là nghĩa hoặc câu có chỗ trống | Could |
 | V14 | **Leech Detection** | Phát hiện từ hay quên | Gắn cờ từ có ≥ 6 lần Again để người học sửa lại ví dụ hoặc ngữ cảnh | Could |
 | V15 | **Upload Image** | Minh hoạ bằng hình | MVP chỉ hỗ trợ image URL. Upload ảnh làm file backup nặng hơn, và từ C1 thường trừu tượng nên ảnh ít hữu ích | Could |
+| V16 | **Active Vocabulary Tracking** | Phân biệt từ đã nhớ với expressions đã tự dùng | Người học tự xác nhận đã dùng expression và nhập câu thực tế. Lưu số lần, lần gần nhất và tối đa 20 câu làm bằng chứng. Không tự đánh dấu Activated từ kết quả flashcard | Must |
 
 **Định nghĩa số liệu từ vựng** (dùng thống nhất trong toàn app):
 - **Learned (đã học):** từ đã vào SRS, đã ôn ít nhất một lần.
@@ -124,71 +126,53 @@ Mức ưu tiên:
 | I1 | **Content Library** | Một nơi gom nội dung muốn đọc, xem, nghe | Thêm item bằng URL, title, type (Article / Video / Podcast), topic, level (B2 / C1), thời lượng ước tính, ghi chú. Trạng thái: To do / Done | Must |
 | I2 | **Open Content** | Truy cập nội dung | Article và podcast mở bằng Safari hoặc app tương ứng. Video YouTube mở bằng link | Must |
 | I3 | **Save Word from Content** | Gắn từ mới với ngữ cảnh thật | Nút Quick Capture (V7) trên màn hình nội dung. Từ được tự gắn source. Danh sách "Words from this content" hiện ngay trong item | Must |
-| I4 | **Mark as Done** | Ghi nhận Reading Progress | Ghi số phút, kèm ghi chú 1–2 câu không bắt buộc: "Ý chính / quan điểm tác giả" | Must |
+| I4 | **Mark as Done + Discussion Notes** | Ghi nhận Reading Progress và chuẩn bị thảo luận | Ghi số phút, ý chính / quan điểm tác giả, tối đa 6 discussion questions và 1 challenge question. Câu hỏi có thể để trống | Must |
 | I5 | **YouTube Embed** | Xem video mà không rời app, tiện lưu từ | Video YouTube phát ngay trong màn hình nội dung | Should |
 | I6 | **Paste-to-Read Reader** | Lưu từ nhanh nhất khi đọc bài dài | Dán text bài báo vào app, chạm vào một từ để mở Quick Capture với câu chứa từ đó điền sẵn | Should |
 | I7 | **Filter theo Topic / Level / Type** | Chọn bài phù hợp | Lọc trong Library | Should |
 | I8 | **Starter Source List** | Biết đọc ở đâu | Danh sách nguồn B2–C1 có sẵn, ví dụ BBC Future, The Conversation, Aeon/Psyche, The Guardian Long Read, Kurzgesagt, TED, podcast The Economist / Hidden Brain | Should |
-| I9 | **Copy Discussion Prompt** | Bắc cầu từ Input sang Speaking | Từ một item đã Done, copy prompt "discuss this article with me" kèm tiêu đề và ghi chú ý chính, rồi luyện nói trên ChatGPT | Should |
+| I9 | **Input-to-Speaking Bridge** | Biến nội dung vừa đọc thành tài liệu chuẩn bị nói | Từ item đã Done, tạo preparation prompt gồm tiêu đề, topic, main idea / author viewpoint, discussion questions, challenge question và expressions đã lưu từ nội dung. Copy sang ChatGPT để chuẩn bị ý tưởng; buổi luyện nói chính diễn ra ở App 1 | Must |
 | I10 | **Import Content List JSON** | Thêm nhiều link cùng lúc | Giống cơ chế import vocab | Could |
 
 **Lưu ý thực tế trên iPhone:** PWA không đọc được nội dung của website bên ngoài, và iOS không cho PWA nhận nội dung từ Share Sheet. Vì vậy MVP dùng **Quick Capture** (gõ hoặc dán từ và câu). Cách lưu nhanh hơn là **Paste-to-Read** (I6).
 
-### 3.3. Speaking Practice
+### 3.3. Speaking Preparation (không phải Speaking Engine)
+
+App 1 — Sói Practice — là nơi luyện nói hằng ngày, quản lý Weekly Topic, Situation, Speak, Opinion & Discussion, Chunk Bank và Error Bank. App 2 chỉ cung cấp tài liệu chuẩn bị nói và ghi âm baseline dài hạn.
 
 | # | Tính năng | Mục đích | Cách hoạt động | Ưu tiên |
 |---|---|---|---|---|
-| S1 | **Topic Library** | Chủ đề đúng trình độ B1–B2 | Khoảng 30 chủ đề, nhóm theo category (Daily Life, Work, Technology, Society, Psychology, Opinion & Debate, Hypothetical). Mỗi chủ đề có **focus** theo yêu cầu B2, ví dụ "give and justify an opinion" hay "compare past and present" | Must |
-| S2 | **Prompt + Copy Prompt** | Bắt đầu buổi nói trong một chạm | Mỗi topic dùng chung một **master template**, chỉ thay topic và focus. Nút Copy Prompt | Must |
-| S3 | **Open ChatGPT** | Chuyển sang ChatGPT nhanh | Mở chatgpt.com. Nếu đã cài app ChatGPT, iOS mở app. Gợi ý dùng Voice mode | Must |
-| S4 | **Log Session** | Ghi nhận buổi nói | Khi quay lại app: "Mark as practiced", số phút, ô ghi chú (dán phần feedback quan trọng từ AI) | Must |
-| S5 | **Topic Status** | Biết chủ đề nào đã luyện | Mỗi topic hiện số lần luyện và ngày gần nhất | Must |
-| S6 | **Monthly 1-minute Recording** | Có bằng chứng tiến bộ để tự đánh giá | Ghi âm 60 giây có đồng hồ đếm. Dùng **cùng một câu hỏi baseline cố định** mỗi lần để so sánh được | Must |
-| S7 | **30-day Reminder** | Duy trì việc ghi âm định kỳ | Dashboard hiện banner khi đã ≥ 30 ngày kể từ lần ghi âm trước. Không dùng push notification | Must |
-| S8 | **Playback & Compare** | Nghe lại để so sánh | Danh sách bản ghi theo ngày. Chọn hai bản (ví dụ baseline và mới nhất) để nghe lần lượt | Must |
-| S9 | **Save Expression to My Words** | Biến feedback thành vốn từ chủ động | Từ màn hình Log Session, Quick Capture với type = expression | Should |
-| S10 | **Custom Topic / Edit Prompt** | Thêm chủ đề riêng | Tạo topic mới với focus riêng, dùng chung template | Should |
-| S11 | **Suggest Next Topic** | Không phải tự chọn | Gợi ý topic chưa luyện hoặc lâu chưa luyện | Could |
+| S1 | **Topic Preparation Library** | Chuẩn bị ý tưởng cho chủ đề B1–B2 | Kho chủ đề theo category. Mỗi chủ đề có focus và prompt ngắn để brainstorm ý tưởng, ví dụ và expressions; không chạy full speaking session | Must |
+| S2 | **Preparation Prompt + Copy** | Tạo brief nhanh | Master template yêu cầu ChatGPT gợi ý 3 góc nhìn, hỏi 3 câu planning, đề xuất 3–5 expressions và 1 challenge question. Không tạo model answer hoàn chỉnh | Must |
+| S3 | **Open ChatGPT** | Mở công cụ chuẩn bị | Mở chatgpt.com để xử lý preparation prompt; không ghi nhận session luyện nói ở App 2 | Must |
+| S4 | **Daily Speaking Session Log** | — | **Bỏ khỏi App 2.** Session log thuộc App 1 để tránh hai lịch sử luyện nói độc lập | Removed |
+| S5 | **Topic Practice Status** | — | **Bỏ khỏi App 2.** Trạng thái Weekly Topic và số buổi luyện thuộc App 1 | Removed |
+| S6 | **Monthly 1-minute Recording** | Có bằng chứng tiến bộ dài hạn | Ghi âm 60 giây theo cùng một câu hỏi baseline cố định mỗi 30 ngày | Must |
+| S7 | **30-day Reminder** | Duy trì ghi âm định kỳ | Dashboard hiện banner khi đã ≥ 30 ngày kể từ lần ghi âm trước. Không dùng push notification | Must |
+| S8 | **Playback & Compare** | Nghe lại để so sánh | Danh sách bản ghi theo ngày. Chọn hai bản để nghe lần lượt | Must |
+| S9 | **Save Expression to My Words** | Biến feedback thành vốn từ | Từ feedback hoặc preparation, Quick Capture với type = expression. Expression có thể được đưa vào SRS và tự đánh dấu Activated sau khi người học thực sự dùng | Must |
+| S10 | **Custom Topic / Edit Preparation Prompt** | Thêm chủ đề riêng | Tạo topic và focus riêng, dùng chung preparation template | Should |
+| S11 | **Suggest Next Topic** | Không phải tự chọn | Gợi ý topic chưa chuẩn bị hoặc lâu chưa xem | Could |
 
-**Master prompt đề xuất:**
+**Preparation prompt rules:**
+- Không tổ chức full speaking session trong App 2.
+- Không sửa lỗi speaking hoặc tạo Error Bank.
+- Không tự viết sẵn bài mẫu dài để người học học thuộc.
+- Khuyến khích người học tự phát triển ý kiến, lý do, ví dụ và so sánh.
+- Sau khi chuẩn bị, người học đưa topic / expressions sang App 1 để thực hành.
 
-```
-You are my friendly, patient English conversation partner. I am a Vietnamese
-learner at B1 level, aiming for B2 speaking.
-
-Topic: {topic}
-Focus: {focus}
-
-During the conversation:
-- Ask one question at a time and wait for my answer.
-- Do NOT correct my mistakes during the conversation. Respond naturally.
-- Keep your replies short (2–3 sentences) so I do most of the talking.
-- Encourage me to give reasons, examples and personal opinions.
-- Ask follow-up questions based on what I say.
-- Continue for about 10 questions, or until I say "END".
-
-When the session ends, give written feedback:
-1. Overall: 2–3 sentences on my fluency and how clearly I expressed my ideas.
-2. My 5 most important mistakes: what I said → a better version → a short reason.
-3. 5 more natural expressions I could have used, each with an example.
-4. Pronunciation notes only if you have enough voice data; otherwise skip.
-5. One thing to focus on next time to move toward B2.
-
-Start with a short greeting and the first question.
-```
-
-**Câu hỏi baseline cố định:** "Describe a typical day in your life, and tell me one thing you would like to change about it and why."
+**Baseline question cố định:** "Describe a typical day in your life, and tell me one thing you would like to change about it and why." Không thay câu hỏi giữa các lần đo, để có thể so sánh bản ghi theo thời gian.
 
 ### 3.4. Learning Progress
 
 | # | Tính năng | Mục đích | Cách hoạt động | Ưu tiên |
 |---|---|---|---|---|
-| P1 | **Today Dashboard** | Biết ngay việc cần làm hôm nay | Checklist 3 bước: Review (số thẻ đến hạn) → Input (1 nội dung) → Speak (1 buổi). Kèm các banner nhắc (ghi âm, backup) | Must |
+| P1 | **Today Dashboard** | Biết ngay việc cần làm hôm nay | Checklist 3 bước: Review (số thẻ đến hạn) → Input (1 nội dung) → Speaking Preparation (1 brief khi phù hợp). Kèm các banner nhắc (ghi âm, backup) | Must |
 | P2 | **Streak** | Khuyến khích học đều | Một ngày được tính khi hoàn thành ít nhất một trong ba hoạt động. Hiện số ngày liên tục hiện tại và kỷ lục | Must |
-| P3 | **Study Time** | Theo dõi thời gian học | Thời gian phiên flashcard được tính tự động. Input và Speaking dùng số phút người học ghi. Hiện thời gian hôm nay, tuần này và tổng | Must |
-| P4 | **Vocabulary Stats** | Theo dõi kho từ | Learned / Remembered / Due / New | Must |
+| P3 | **Study Time** | Theo dõi thời gian học | Thời gian phiên flashcard được tính tự động. Input dùng số phút người học ghi. Không ghi session Speaking trong App 2; App 1 sở hữu thời gian luyện nói. Hiện thời gian hôm nay, tuần này và tổng | Must |
+| P4 | **Vocabulary Stats** | Theo dõi kho từ | Learned / Remembered / Due / New / Activated. Activated là expression người học xác nhận đã tự sử dụng và lưu câu thực tế | Must |
 | P5 | **Reading Stats** | Theo dõi tiến độ Reading | Số nội dung đã hoàn thành, phân bổ theo topic, số từ đã lưu từ nội dung | Must |
-| P6 | **Speaking Stats** | Theo dõi tiến độ Speaking | Số buổi, số topic đã luyện, số bản ghi âm, ngày ghi âm tiếp theo | Must |
+| P6 | **Speaking Support Stats** | Theo dõi mức độ chuẩn bị và vốn từ chủ động | Số expressions đã Activated, tổng lượt tự sử dụng, số nội dung có Discussion Brief, số bản ghi baseline và ngày ghi âm tiếp theo. Không đếm daily speaking sessions của App 1 | Must |
 | P7 | **Activity History** | Xem lại hoạt động gần đây | Danh sách theo thời gian: phiên review, bài đã đọc, buổi nói, ghi âm | Must |
 | P8 | **Review History** | Hiểu quá trình nhớ một từ | Mỗi lần ôn đều được lưu (ngày, đánh giá). Word Detail hiện số lần nhớ/quên, ngày ôn tiếp theo | Must (lưu) / Should (hiển thị chi tiết) |
 | P9 | **Heatmap / Charts** | Trực quan hoá | Lịch hoạt động kiểu GitHub | Could |
@@ -199,7 +183,7 @@ Start with a short greeting and the first question.
 |---|---|---|---|---|
 | D1 | **PWA cài lên Home Screen, chạy offline** | Dùng như app trên iPhone | Mở từ Home Screen, toàn màn hình, chức năng cốt lõi chạy không cần mạng | Must |
 | D2 | **Local-first Storage** | Dữ liệu nằm trên thiết bị | IndexedDB. Xin quyền lưu trữ bền vững nếu trình duyệt hỗ trợ | Must |
-| D3 | **Export Full Backup** | Sao lưu toàn bộ | Một file JSON `fileType: "app-backup"`: từ vựng, tiến độ SRS, review log, content library, speaking log, cài đặt. Tuỳ chọn **kèm hoặc không kèm ghi âm** | Must |
+| D3 | **Export Full Backup** | Sao lưu toàn bộ | Một file JSON `fileType: "app-backup"`: từ vựng (bao gồm activation history), tiến độ SRS, review log, content library, activity log, baseline recordings và cài đặt. Tuỳ chọn **kèm hoặc không kèm ghi âm** | Must |
 | D4 | **Restore Backup** | Khôi phục an toàn | Kiểm tra `fileType` → Preview → gợi ý export dữ liệu hiện tại trước → xác nhận **thay thế toàn bộ**. Huỷ thì dữ liệu giữ nguyên | Must |
 | D5 | **Phân biệt loại file** | Tránh import nhầm | `vocab-list` chỉ import ở Words. `app-backup` chỉ dùng ở Restore. Sai loại thì báo lỗi rõ ràng | Must |
 | D6 | **Backup Reminder** | Giảm rủi ro mất dữ liệu | Banner trên Today khi đã > 7 ngày chưa export | Must |
@@ -223,14 +207,14 @@ flowchart TD
     C1 --> D
     C2 --> D
     D --> E[1. Review Flashcards]
-    E --> F[Learn New: tối đa 10 từ]
+    E --> F[Learn New: tối đa 5 từ]
     F --> G[2. Input: đọc, xem, nghe]
     G --> H[Quick Capture từ mới]
     H --> G
     G --> I[Mark as Done]
-    I --> J[3. Speak: chọn topic]
-    J --> K[Copy Prompt, mở ChatGPT]
-    K --> L[Log Session]
+    I --> J[3. Speaking Preparation: chọn topic / discussion brief]
+    J --> K[Copy preparation prompt, mở ChatGPT]
+    K --> L[Đưa topic và expressions sang App 1 để luyện nói]
     L --> M[Hoàn thành ngày, cập nhật streak]
     M --> N[Progress]
 ```
@@ -302,28 +286,28 @@ flowchart TD
     H --> Q
     Q --> W[Quick Capture: word, câu ngữ cảnh, tự gắn source]
     W --> E
-    E --> X[Mark as Done: số phút, ý chính, quan điểm tác giả]
+    E --> X[Mark as Done: số phút, ý chính, câu hỏi thảo luận, challenge]
     X --> Y[Cập nhật Reading Progress]
 ```
 
-### 4.5. Speaking Practice và ghi âm định kỳ
+### 4.5. Speaking Preparation và ghi âm định kỳ
 
 ```mermaid
 flowchart TD
-    A[Speak] --> B[Chọn topic]
-    B --> C[Topic Detail: focus, prompt]
-    C --> D[Copy Prompt]
-    D --> E[Open ChatGPT]
-    E --> F[Paste prompt, nói bằng Voice mode]
-    F --> G[Nói END, nhận feedback dạng text]
-    G --> H[Quay lại app]
-    H --> I[Log Session: số phút, ghi chú feedback]
-    I --> J[Cập nhật Speaking Progress]
+    A[Speak / Speaking Preparation] --> B{Nguồn chuẩn bị}
+    B -->|Topic Library| C[Chọn topic và focus]
+    B -->|Input đã Done| D[Discussion Brief: ý chính, câu hỏi, expressions]
+    C --> E[Copy preparation prompt]
+    D --> E
+    E --> F[Mở ChatGPT để brainstorm]
+    F --> G[Đưa topic / expressions sang App 1]
     R[Banner: đã 30 ngày] --> S[Monthly Recording]
     S --> T[Đọc câu hỏi baseline cố định]
     T --> U[Ghi âm 60 giây]
     U --> V[Lưu, nghe so sánh với bản trước]
 ```
+
+App 2 không ghi nhận buổi luyện nói thường ngày. App 1 quản lý session, chunks và lỗi; App 2 chỉ quản lý tài liệu chuẩn bị và baseline recordings.
 
 ### 4.6. Xem tiến độ, Export và Restore
 
@@ -351,7 +335,7 @@ flowchart TD
 ### Luồng quan trọng nhất cho MVP
 1. **Review Flashcards (4.2):** thói quen hằng ngày, dùng nhiều nhất.
 2. **Quick Capture khi đọc (4.4):** nguồn từ vựng chất lượng nhất cho mục tiêu C1.
-3. **Copy Prompt → ChatGPT → Log Session (4.5):** toàn bộ giá trị của phần Speaking.
+3. **Input-to-Speaking Brief (4.5):** chuyển bài đọc thành tài liệu chuẩn bị nói; buổi luyện tập được quản lý ở App 1.
 4. **Export / Restore (4.6):** dữ liệu chỉ nằm trên một thiết bị, đây là "bảo hiểm" duy nhất.
 
 ---
@@ -380,9 +364,10 @@ flowchart TD
     L3 --> CD[Content Detail: mở nội dung, từ đã lưu, Mark as Done]
     T3 --> CE[Content Editor: Add, Edit]
 
-    T4 --> L4[Topic List]
-    L4 --> TD4[Topic Detail: prompt, Copy, Open ChatGPT, Log Session]
-    T4 --> REC[Monthly Recording: ghi âm, danh sách, so sánh]
+    T4 --> L4[Topic Preparation Library]
+    L4 --> TD4[Preparation Brief: ideas, questions, expressions]
+    T4 --> IB[Input-to-Speaking Briefs]
+    T4 --> REC[Monthly Baseline Recording: ghi âm, danh sách, so sánh]
 
     T5 --> OV[Overview Stats]
     T5 --> AH[Activity History]
@@ -409,9 +394,9 @@ flowchart TD
 
 | Nhóm | Tính năng |
 |---|---|
-| Vocabulary | V1 · V2 · V3 · V4 · V5 · V6 · V7 · V8 |
-| Input | I1 · I2 · I3 · I4 |
-| Speaking | S1 · S2 · S3 · S4 · S5 · S6 · S7 · S8 |
+| Vocabulary | V1 · V2 · V3 · V4 · V5 · V6 · V7 · V8 · V16 |
+| Input | I1 · I2 · I3 · I4 · I9 |
+| Speaking Preparation | S1 · S2 · S3 · S6 · S7 · S8 · S9 |
 | Progress | P1 · P2 · P3 · P4–P6 · P7 · P8 (lưu) |
 | Data | D1 · D2 · D3 · D4 · D5 · D6 |
 
@@ -419,13 +404,18 @@ flowchart TD
 1. Vocabulary + Backup.
 2. Input + Speaking.
 3. Today + Progress.
-4. v1.1: Should-have theo thứ tự V9 TTS → I6 Paste-to-Read → I5 YouTube Embed → S9 Save Expression → V11 Vocab Generator Prompt → I9 Discussion Prompt → còn lại.
+4. v1.1: V9 TTS → I6 Paste-to-Read → I5 YouTube Embed → V11 Vocab Generator Prompt → S10 Custom Topic → S11 Suggest Next Topic → còn lại.
+
+### Ranh giới với App 1 — Sói Practice
+- App 1 sở hữu Weekly Topic, Weekly Active Chunks, Chunk Bank, Situation, Speak, Opinion & Discussion, Retelling, Fluency, Error Bank và daily speaking session log.
+- App 2 sở hữu Vocabulary SRS, Input Library, Discussion Briefs, Active Vocabulary và Monthly Baseline Recordings.
+- Không đồng bộ hoặc nhân bản Chunk Bank / Error Bank / speaking session log trong App 2.
 
 ### Quyết định sản phẩm và giả định
 - **Chỉ My Words được đưa vào học.** All Words là kho tham khảo.
 - **SM-2 thay vì FSRS** cho MVP.
 - **Restore = thay thế toàn bộ, có xác nhận.** Không merge ở v1.0.
-- **Thời gian Input và Speaking do người học tự ghi.**
+- **Thời gian Input do người học tự ghi.** App 2 không ghi thời gian session Speaking; App 1 sở hữu dữ liệu đó.
 - **Rủi ro chính là mất dữ liệu** khi xoá app hoặc dữ liệu Safari. Biện pháp: Backup Reminder và lưu file vào iCloud Drive.
 
 ### Ngoài phạm vi v1.0
@@ -434,8 +424,8 @@ Tài khoản, cloud sync, AI API, chatbot trong app, chấm điểm phát âm, n
 ### Tiêu chí "MVP thành công" sau 30 ngày tự dùng
 - Học ≥ 25/30 ngày, hầu hết các ngày không còn thẻ đến hạn tồn đọng.
 - Tỉ lệ nhớ khi ôn (không bấm Again) khoảng 85–90%.
-- ≥ 3 nội dung Input và ≥ 3 buổi Speaking mỗi tuần.
-- Có 2 bản ghi âm để tự so sánh.
+- ≥ 3 nội dung Input mỗi tuần; App 1 quản lý mục tiêu 3–4 buổi Speaking mỗi tuần.
+- Có 2 bản ghi baseline để tự so sánh; có ít nhất 1 Input-to-Speaking brief mỗi tuần.
 - Phần lớn từ trong My Words có câu ngữ cảnh từ nội dung thật.
 
 ---

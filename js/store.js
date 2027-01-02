@@ -13,7 +13,7 @@ export const CONTENT_TOPICS = [
 export const RECORD_EVERY_DAYS = 30;
 export const BACKUP_EVERY_DAYS = 7;
 
-const DEFAULT_META = { newPerDay: 10, firstUse: null, lastBackup: null };
+const DEFAULT_META = { newPerDay: 5, firstUse: null, lastBackup: null };
 
 export const S = {
   words: new Map(),
@@ -115,6 +115,35 @@ export async function putWords(list) {
 }
 
 export const wordsFromContent = (contentId) => [...S.words.values()].filter((w) => w.sourceId === contentId);
+
+// Người học xác nhận đã tự sử dụng expression trong một câu nói thực tế.
+// App không tự suy luận activation từ kết quả flashcard.
+export async function markWordActivated(wordId, context) {
+  const w = S.words.get(wordId);
+  if (!w) throw new Error('Không tìm thấy từ vựng.');
+  const sentence = str(context, 1000);
+  if (!sentence) throw new Error('Hãy nhập câu bạn đã tự sử dụng.');
+  const at = nowISO();
+  const history = Array.isArray(w.activationHistory) ? [...w.activationHistory] : [];
+  history.unshift({ at, context: sentence });
+  const updated = {
+    ...w,
+    activationCount: (Number(w.activationCount) || 0) + 1,
+    lastActivatedAt: at,
+    activationHistory: history.slice(0, 20),
+  };
+  await saveWord(updated);
+  return updated;
+}
+
+export function activationStats() {
+  const words = [...S.words.values()].filter((w) => w.mine);
+  return {
+    activated: words.filter((w) => (Number(w.activationCount) || 0) > 0).length,
+    uses: words.reduce((n, w) => n + (Number(w.activationCount) || 0), 0),
+  };
+}
+
 
 /* ---------- SRS ---------- */
 

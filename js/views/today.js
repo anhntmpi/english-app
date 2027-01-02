@@ -18,7 +18,6 @@ export function today() {
   const fresh = newLeftToday(day);
   const reviewedToday = logsOf('review').some((l) => l.day === day);
   const inputToday = logsOf('input').filter((l) => l.day === day);
-  const speakToday = logsOf('speak').filter((l) => l.day === day);
   const st = streak(day);
   const vs = vocabStats(day);
 
@@ -52,7 +51,7 @@ export function today() {
       <ol class="small">
         <li>Words → <b>Import</b> → <b>Tải bộ từ mẫu</b> (171 từ B2–C1), hoặc thêm từ thủ công.</li>
         <li>Input → thêm bài đọc, video bạn muốn xem.</li>
-        <li>Speak → chọn chủ đề, copy prompt, mở ChatGPT.</li>
+        <li>Speak → chuẩn bị chủ đề hoặc discussion brief từ bài đã đọc.</li>
       </ol>
     </div>` : '';
 
@@ -71,8 +70,7 @@ export function today() {
         ${step(reviewDone, 1, 'Review từ vựng', reviewSub, reviewHref, due || fresh ? 'Học' : '›')}
         ${step(inputToday.length > 0, 2, 'Input: đọc, xem, nghe',
           inputToday.length ? `Đã xong: ${esc(inputToday[0].title)}` : `${todo} nội dung chờ đọc`, '#/input', '›')}
-        ${step(speakToday.length > 0, 3, 'Speak với ChatGPT',
-          speakToday.length ? `Đã luyện: ${esc(speakToday[0].title)}` : 'Chọn 1 chủ đề, nói khoảng 10 phút', '#/speak', '›')}
+        ${step(false, 3, 'Chuẩn bị Speaking', 'Chọn chủ đề hoặc chuyển bài đọc thành discussion brief', '#/speak', '›')}
       </div>
       <p class="muted small center mt">${st.activeToday ? 'Hôm nay đã được tính vào chuỗi ngày học.' : 'Hoàn thành 1 bước bất kỳ để giữ chuỗi ngày học.'}</p>`,
     mount(el) {

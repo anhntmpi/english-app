@@ -4,7 +4,7 @@ import { esc, uid, nowISO, fmtDay, isHttpUrl, hostOf } from '../util.js';
 import { header, empty, toast, confirmBox, sheet, opts, copyText } from '../ui.js';
 import { quickCapture } from '../capture.js';
 import { buildVocabPrompt } from '../vocab-prompt.js';
-import { CHATGPT_URL } from '../topics.js';
+import { CHATGPT_URL, buildInputDiscussionPrompt } from '../topics.js';
 
 const MAX_TRANSCRIPT = 12000; // ~2000 từ, đủ nhỏ để ChatGPT xử lý ổn định
 const ICON = { article: '📰', video: '▶️', podcast: '🎧' };
@@ -62,7 +62,11 @@ export function detail(ctx) {
         <div class="list">${words.length ? words.map((w) => `<a class="li" href="#/word/${encodeURIComponent(w.id)}?from=${encodeURIComponent(c.id)}"><span class="grow"><b>${esc(w.word)}</b><br><span class="muted small one">${esc(w.context || (w.senses[0] && w.senses[0].meaningVi) || '')}</span></span></a>`).join('') : '<p class="muted small">Chưa có.</p>'}</div>
       </div>
       ${c.status === 'done' ? `<div class="card"><b>✓ Đã hoàn thành ${c.doneAt ? fmtDay(c.doneAt.slice(0, 10)) : ''}</b>${c.summary ? `<p class="small pre">${esc(c.summary)}</p>` : ''}
-        <button class="link small" data-undone>Chuyển lại To do</button></div>`
+        ${(c.discussionQuestions || []).length ? `<div class="mt"><b class="small">Discussion questions</b><ol class="small">${c.discussionQuestions.map((q) => `<li>${esc(q)}</li>`).join('')}</ol></div>` : ''}
+        ${c.challengeQuestion ? `<p class="small"><b>Challenge:</b> ${esc(c.challengeQuestion)}</p>` : ''}
+        <button class="btn primary block mt" data-discuss>🗣 Prepare a discussion from this content</button>
+        <a class="btn block mt" href="${CHATGPT_URL}" target="_blank" rel="noopener noreferrer">Mở ChatGPT ↗</a>
+        <button class="link small mt" data-undone>Chuyển lại To do</button></div>`
         : '<button class="btn ok block" data-done>✓ Mark as Done</button>'}
       <div class="row gap mt">
         <a class="btn grow" href="#/content-edit/${encodeURIComponent(c.id)}">✏️ Sửa</a>
@@ -73,6 +77,13 @@ export function detail(ctx) {
       el.querySelector('[data-ai]').addEventListener('click', () => vocabFromTranscript(c, ctx));
       const d = el.querySelector('[data-done]');
       if (d) d.addEventListener('click', () => markDone(c, ctx));
+      const discuss = el.querySelector('[data-discuss]');
+      if (discuss) discuss.addEventListener('click', async () => {
+        const expressions = wordsFromContent(c.id).slice(0, 10).map((w) => { const sense = (w.senses || []).find((x) => x.meaningVi || x.definitionEn); return `${w.word}${sense ? ` — ${sense.meaningVi || sense.definitionEn}` : ''}${w.context ? ` (context: ${w.context})` : ''}`; });
+        const prompt = buildInputDiscussionPrompt({ ...c, expressions });
+        const copied = await copyText(prompt);
+        toast(copied ? 'Đã copy discussion brief. Mở ChatGPT để chuẩn bị thảo luận.' : 'Không copy được; hãy thử lại.');
+      });
       const u = el.querySelector('[data-undone]');
       if (u) u.addEventListener('click', async () => {
         await saveContent({ ...c, status: 'todo' });
@@ -138,7 +149,10 @@ function markDone(c, ctx) {
     <h3>Hoàn thành</h3>
     <form class="form" data-f>
       <label>Thời gian (phút)<input name="minutes" type="number" inputmode="numeric" min="1" max="600" value="${c.minutes || 15}" required></label>
-      <label>Ý chính · quan điểm tác giả (không bắt buộc)<textarea name="summary" rows="4" placeholder="1–2 câu bằng tiếng Anh: bài nói gì, tác giả đứng về phía nào?"></textarea></label>
+      <label>Ý chính · quan điểm tác giả (không bắt buộc)<textarea name="summary" rows="3" placeholder="1–2 câu bằng tiếng Anh: bài nói gì, tác giả đứng về phía nào?">${esc(c.summary || '')}</textarea></label>
+      <label>Discussion questions (mỗi câu một dòng)<textarea name="questions" rows="3" placeholder="Do you agree with the author's view?&#10;How does this affect everyday life?">${esc((c.discussionQuestions || []).join('\n'))}</textarea></label>
+      <label>Challenge question (không bắt buộc)<textarea name="challenge" rows="2" placeholder="What might someone who disagrees say?">${esc(c.challengeQuestion || '')}</textarea></label>
+      <p class="small muted">Các câu hỏi này sẽ được dùng để tạo Input-to-Speaking brief. App không lưu buổi luyện nói.</p>
       <div class="row gap mt"><button type="button" class="btn grow" data-close>Huỷ</button><button class="btn primary grow">Lưu</button></div>
     </form>`, (root, close) => {
     root.querySelector('[data-f]').addEventListener('submit', async (e) => {
@@ -146,7 +160,9 @@ function markDone(c, ctx) {
       const f = e.target;
       const minutes = Math.max(1, Math.min(600, parseInt(f.elements.minutes.value, 10) || 1));
       const summary = f.elements.summary.value.trim().slice(0, 3000);
-      await saveContent({ ...c, status: 'done', doneAt: nowISO(), summary });
+      const discussionQuestions = f.elements.questions.value.split('\n').map((x) => x.trim()).filter(Boolean).slice(0, 6);
+      const challengeQuestion = f.elements.challenge.value.trim().slice(0, 500);
+      await saveContent({ ...c, status: 'done', doneAt: nowISO(), summary, discussionQuestions, challengeQuestion });
       await addLog({ type: 'input', seconds: minutes * 60, refId: c.id, title: c.title, note: summary, topic: c.topic, contentType: c.type });
       toast('Đã ghi nhận 👍');
       close(true);

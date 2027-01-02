@@ -59,25 +59,36 @@ export const CATEGORIES = [...new Set(TOPICS.map((t) => t.category))];
 export const topicById = (id) => TOPICS.find((t) => t.id === id);
 
 export function buildPrompt(t) {
-  return `You are my friendly, patient English conversation partner. I am a Vietnamese learner at B1 level, aiming for B2 speaking.
+  return `You are my English speaking preparation coach. My current level is B1–B2 and my goal is fluent, natural B2 speaking.
 
 Topic: ${t.title}
-Focus: ${t.focus}
+Speaking focus: ${t.focus}
 
-During the conversation:
-- Ask one question at a time and wait for my answer.
-- Do NOT correct my mistakes during the conversation. Respond naturally, like a friend.
-- Keep your replies short (2-3 sentences) so I do most of the talking.
-- Encourage me to give reasons, examples and personal opinions.
-- Ask follow-up questions based on what I say.
-- Continue for about 10 questions, or until I say "END".
+Help me prepare, but do NOT run a full speaking session.
+1. Give me 3 useful angles or ideas I could discuss.
+2. Ask me 3 short planning questions, one at a time, to help me develop my own opinions and examples.
+3. Suggest 3–5 natural everyday expressions that fit this topic, with short examples.
+4. Finish with one challenging follow-up question I can take to my speaking practice.
 
-When the session ends, give written feedback:
-1. Overall: 2-3 sentences on my fluency and how clearly I expressed my ideas.
-2. My 5 most important mistakes: what I said -> a better version -> a short reason.
-3. 5 more natural expressions I could have used, each with an example.
-4. Pronunciation notes only if you have enough voice data; otherwise skip this part.
-5. One thing to focus on next time to move toward B2.
+Do not write a full model answer for me. Keep the language natural and accessible at B1–B2 level. Encourage me to use my own experience.`;
+}
 
-Start with a short greeting and the first question.`;
+export function buildInputDiscussionPrompt(content) {
+  const expressions = Array.isArray(content.expressions) ? content.expressions : [];
+  const questions = Array.isArray(content.discussionQuestions) ? content.discussionQuestions : [];
+  return `You are helping me prepare to discuss something I have just read or watched. My goal is fluent, natural B2 speaking.
+
+CONTENT: ${content.title || 'Untitled'}
+TOPIC: ${content.topic || 'General'}
+MAIN IDEA / AUTHOR'S VIEWPOINT: ${content.summary || 'Not provided'}
+
+DISCUSSION QUESTIONS:
+${questions.length ? questions.map((q, i) => `${i + 1}. ${q}`).join('\n') : 'Create 3 thoughtful discussion questions based on the content.'}
+
+CHALLENGE QUESTION: ${content.challengeQuestion || 'Add one question that challenges a reasonable opinion.'}
+
+USEFUL EXPRESSIONS FROM THIS CONTENT:
+${expressions.length ? expressions.map((x) => `- ${x}`).join('\n') : '- Suggest up to 5 natural expressions that are useful for discussing this topic.'}
+
+Help me prepare, not memorize. First ask me which question I want to discuss. Then help me develop my own ideas using reasons, examples and comparisons. Do not give me a full model answer. Keep your language natural and accessible at B1–B2 level. Do not correct me unless I ask.`;
 }

@@ -1,9 +1,9 @@
 // Words: danh sách (Review / My Words / All Words), Word Detail, Word Editor, Import JSON.
 import { S, dueCards, hasMeaning, findByKey, makeWord, saveWord, deleteWord, cleanWordContent, reviewsOf,
-  vocabStats, newLeftToday, WORD_TYPES, LEVELS, contentById } from '../store.js';
+  vocabStats, newLeftToday, WORD_TYPES, LEVELS, contentById, markWordActivated } from '../store.js';
 import { isMature, GRADE_LABELS } from '../srs.js';
 import { esc, normKey, fmtDay, today, isHttpUrl } from '../util.js';
-import { header, empty, toast, confirmBox, pickFile, opts } from '../ui.js';
+import { header, empty, toast, confirmBox, pickFile, opts, sheet } from '../ui.js';
 import { quickCapture } from '../capture.js';
 import { readFileText, parseJson, analyzeVocab, commitVocab } from '../data-io.js';
 
@@ -184,6 +184,13 @@ export function detail(ctx) {
         ${w.sourceTitle ? `<p class="small mt">📎 Nguồn: ${src ? `<a href="#/content/${encodeURIComponent(src.id)}">${esc(w.sourceTitle)}</a>` : esc(w.sourceTitle)}</p>` : ''}
       </div>
       <div class="card"><b>Tiến độ</b>${srs}</div>
+      <div class="card">
+        <div class="row between"><b>Active Vocabulary</b><span class="tag ${w.activationCount ? 'ok' : ''}">${Number(w.activationCount) || 0} lần dùng</span></div>
+        <p class="small muted">Chỉ ghi nhận khi bạn thực sự tự sử dụng expression trong câu nói, không tính việc nhớ đáp án flashcard.</p>
+        ${w.lastActivatedAt ? `<p class="small">Lần gần nhất: ${fmtDay(w.lastActivatedAt.slice(0, 10))}</p>` : ''}
+        ${w.mine ? '<button class="btn block mt" data-activate>✓ Tôi đã tự sử dụng expression này</button>' : '<p class="small muted">Thêm vào My Words trước khi theo dõi việc sử dụng chủ động.</p>'}
+        ${(w.activationHistory || []).length ? `<details class="mt"><summary class="small">Lịch sử sử dụng (${w.activationHistory.length})</summary>${w.activationHistory.slice(0, 10).map((a) => `<p class="small hist">${esc(a.context)}<br><span class="muted">${fmtDay(a.at.slice(0, 10))}</span></p>`).join('')}</details>` : ''}
+      </div>
       <div class="row gap">
         <button class="btn grow" data-mine>${w.mine ? '− Bỏ khỏi My Words' : '＋ Add to My Words'}</button>
         <a class="btn grow" href="#/word-edit/${encodeURIComponent(w.id)}${fq}">✏️ Sửa</a>
@@ -196,6 +203,24 @@ export function detail(ctx) {
         await saveWord({ ...w, mine: !w.mine });
         ctx.refresh();
       });
+      const activate = el.querySelector('[data-activate]');
+      if (activate) activate.addEventListener('click', () => sheet(`
+        <h3>Ghi nhận đã tự sử dụng</h3>
+        <p class="small muted">Nhập câu bạn đã thực sự nói hoặc sử dụng trong một tình huống giao tiếp.</p>
+        <form class="form" data-activation-form>
+          <label>Your sentence<textarea name="context" rows="3" required placeholder="I used this expression when..."></textarea></label>
+          <div class="row gap mt"><button type="button" class="btn grow" data-close>Huỷ</button><button class="btn primary grow">Lưu</button></div>
+        </form>`, (root, close) => {
+          root.querySelector('[data-activation-form]').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            try {
+              await markWordActivated(w.id, e.target.elements.context.value);
+              close(true);
+              toast('Đã ghi nhận Active Vocabulary.');
+              ctx.refresh();
+            } catch (err) { toast(err.message); }
+          });
+        }));
       el.querySelector('[data-del]').addEventListener('click', async () => {
         if (!(await confirmBox(`Xoá "${w.word}"?`, 'Xoá luôn tiến độ và lịch sử ôn của từ này. Không hoàn tác được.', 'Xoá', true))) return;
         await deleteWord(w.id);

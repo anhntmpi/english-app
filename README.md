@@ -1,4 +1,4 @@
-﻿# English App v1.0 (Read C1 · Speak B2)
+﻿# English Learning Hub v1.2.0 (Read C1 · Speak B2)
 
 Ứng dụng học tiếng Anh cá nhân, chạy dạng PWA trên iPhone, dữ liệu lưu trên máy (IndexedDB).
 Kế hoạch sản phẩm: [product-plan.md](product-plan.md).
@@ -9,11 +9,11 @@ Toàn bộ tính năng Must-have ở mục 6 của `product-plan.md`:
 
 | Tab | Tính năng |
 |---|---|
-| **Today** | Checklist 3 bước (Review → Input → Speak), chuỗi ngày học, thời gian hôm nay, banner nhắc ghi âm 30 ngày và backup 7 ngày |
-| **Words** | Review / My Words / All Words, tìm kiếm; Flashcard Active Recall + SRS (SM-2, 4 nút); 10 từ mới mỗi ngày; thêm / sửa / xoá từ (nhiều nghĩa, nhiều ví dụ); Lưu nhanh; Import JSON có xem trước, Skip / Update từ trùng |
+| **Today** | Checklist 3 bước (Review → Input → Speaking Preparation), chuỗi ngày học, thời gian hôm nay, banner nhắc ghi âm 30 ngày và backup 7 ngày |
+| **Words** | Review / My Words / All Words, tìm kiếm; Flashcard Active Recall + SRS (SM-2, 4 nút); 5 từ mới mỗi ngày (khuyến nghị 3–5); thêm / sửa / xoá từ (nhiều nghĩa, nhiều ví dụ); Lưu nhanh; Import JSON có xem trước, Skip / Update từ trùng |
 | **Input** | Học qua đọc và nghe: thư viện article (reading), video và podcast (listening) với To do / Done. Mở nguồn, vừa đọc/nghe vừa **lưu từ mới kèm nguồn** (từ vào Words để ôn SRS). Xong thì Mark as Done: ghi số phút và ý chính (1–2 câu tiếng Anh), tính vào thời gian học và bước Input trong Today. Xem [cách dùng Input](#cách-dùng-input) |
-| **Speak** | 30 chủ đề B1–B2; Copy Prompt; mở ChatGPT; ghi nhận buổi nói kèm feedback; ghi âm 1 phút với câu hỏi cố định, nghe lại và so sánh 2 bản |
-| **Progress** | Số liệu từ vựng, Reading, Speaking, thời gian; lịch sử hoạt động; Export / Restore backup; Export My Words; số từ mới mỗi ngày |
+| **Speak** | Topic Preparation Library; Input-to-Speaking Discussion Brief; lưu expressions; ghi âm baseline 1 phút với câu hỏi cố định, nghe lại và so sánh 2 bản |
+| **Progress** | Số liệu từ vựng, Active Vocabulary, Reading, Speaking Preparation, thời gian; lịch sử hoạt động; Export / Restore backup; Export My Words; số từ mới mỗi ngày |
 
 Quy ước số liệu:
 - **Đã học:** từ đã được ôn ít nhất 1 lần.
@@ -117,3 +117,8 @@ Script chạy một web server cục bộ, mở `tools/test.html` bằng Edge he
 
 Chưa kiểm thử tự động được: chọn file thật, ghi âm bằng micro thật, cài PWA trên iPhone. Các phần này cần thử tay trên máy.
 
+
+
+## Ranh giới với Sói Practice (App 1)
+
+App 2 quản lý Input Library, Vocabulary SRS, Active Vocabulary, Discussion Briefs và Monthly Baseline Recordings. App 1 quản lý Weekly Topic, Chunk Bank, Situation, Speak, Retelling, Fluency, Error Bank và daily speaking sessions. Không sử dụng App 2 để tạo thêm session log hoặc Error Bank trùng lặp.
